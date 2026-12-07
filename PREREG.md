@@ -9,7 +9,7 @@ Books dated ≤1885), possibly with encoder miscounts or OCR-induced word-count 
 
 ## Pipeline (frozen)
 * Conventions: W1 (whitespace words, hyphen-joined), W2 (hyphen-split), W3 (all whitespace tokens), L (letter index).
-  Every start offset in every text is scored (stage 1: English quadgram vs. the decode's own unigram model,
+  Every start offset in every text is scored (windows where <90% of cipher numbers decode to a letter are skipped) (stage 1: English quadgram vs. the decode's own unigram model,
   z-normalised within the book, at levels T = 150/300/600/all).
 * Top 5 offsets per (book, convention, cipher) are refined by the drift-tolerant stage 2 (cumulative shifts in
   25-word segments up to word 600 and 100-word segments beyond, |shift| ≤ 12, acceptance penalty 4 nats),

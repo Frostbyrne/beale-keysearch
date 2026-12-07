@@ -58,7 +58,7 @@ int tokenize(const unsigned char *s, int n, int conv, unsigned char *out) {
 }
 
 // Null model = i.i.d. letters from the decode's own unigram distribution (add-0.5 smoothed).
-// Returns 0 if fewer than 70% of positions decode to a letter (window invalid).
+// Returns 0 if fewer than 90% of positions decode to a letter (window invalid).
 static float LOGC[8192];
 static int logc_init = 0;
 static void init_logc(void) {
@@ -70,7 +70,7 @@ static int unigram_bg(const unsigned char *x, int nc, float *lf) {
     int cnt[27] = {0};
     for (int i = 0; i < nc; i++) cnt[x[i] < 26 ? x[i] : 26]++;
     int known = nc - cnt[26];
-    if (known * 10 < nc * 7) return 0;
+    if (known * 10 < nc * 9) return 0;
     float lk = logf(known + 13.0f);
     for (int k = 0; k < 26; k++) lf[k] = LOGC[cnt[k]] - lk;
     lf[26] = 0;
