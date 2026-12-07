@@ -141,12 +141,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("source"); ap.add_argument("parquet"); ap.add_argument("out")
     ap.add_argument("--max-books", type=int, default=0); ap.add_argument("--procs", type=int, default=os.cpu_count())
+    ap.add_argument("--part", type=int, default=0); ap.add_argument("--nparts", type=int, default=1)
     a = ap.parse_args()
     H = {}
     nb = 0; t0 = time.time()
     def gen():
         for i, x in enumerate(iter_books(a.source, a.parquet)):
             if a.max_books and i >= a.max_books: break
+            if i % a.nparts != a.part: continue
             yield x
     with gzip.open(a.out + ".jsonl.gz", "wt") as f, mp.Pool(a.procs) as pool:
         for rec, hists in pool.imap_unordered(process, gen(), chunksize=1):

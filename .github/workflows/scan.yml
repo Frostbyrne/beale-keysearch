@@ -6,6 +6,8 @@ on:
       shards: {description: "JSON list of shard indices", required: true, default: "[1]"}
       max_books: {description: "0 = all", required: false, default: "0"}
       tag: {description: "run tag", required: false, default: "run"}
+      parts: {description: "JSON list of part indices", required: false, default: "[0]"}
+      nparts: {description: "number of parts per shard", required: false, default: "1"}
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -15,6 +17,7 @@ jobs:
       max-parallel: 2
       matrix:
         shard: ${{ fromJSON(github.event.inputs.shards) }}
+        part: ${{ fromJSON(github.event.inputs.parts) }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -40,9 +43,9 @@ jobs:
       - name: scan
         run: |
           mkdir -p out
-          python src/scan.py ${{ inputs.source }} shard.parquet out/${{ inputs.source }}_${{ matrix.shard }} --max-books ${{ inputs.max_books }} --procs $(nproc)
+          python src/scan.py ${{ inputs.source }} shard.parquet out/${{ inputs.source }}_${{ matrix.shard }}_p${{ matrix.part }} --max-books ${{ inputs.max_books }} --procs $(nproc) --part ${{ matrix.part }} --nparts ${{ inputs.nparts }}
       - uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.tag }}-${{ inputs.source }}-${{ matrix.shard }}
+          name: ${{ inputs.tag }}-${{ inputs.source }}-${{ matrix.shard }}-p${{ matrix.part }}
           path: out/
           retention-days: 30
