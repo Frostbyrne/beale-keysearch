@@ -52,3 +52,9 @@ English or names list") already rejects them. It is now made objective: the stor
 unigram entropy ≥ 2.5 bits. Random 60-letter English windows never fall below 3.17 bits (20,000 samples) and
 synthetic names lists never below 3.35, so the filter cannot remove a true decipherment. A *secondary rule* also
 recomputes the shuffled-control threshold from non-degenerate hits only; both rules and their power are reported.
+
+## Addendum C (2026-12-07, disclosed post hoc): specificity check for fingerprint hits
+Text regions made of repeated alphabet lists (e.g. "A B C … Z" telegraph tables) give a high F for ANY short ascending
+steps. A fingerprint candidate must therefore also show specificity: F on the cipher's real steps minus the mean F
+on the same steps jittered by a random shift in [−20, 20] (200 jitters) must be ≥ 0.25. Planted forward-scan sources
+give an excess of 0.44–0.63 (F ≈ 0.98–1.0); a random window gives ≈ 0. Tool: `src/fp_specificity.py`.

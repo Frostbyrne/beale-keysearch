@@ -23,3 +23,7 @@
 * **Dictionary-degenerate hits (LoC).** 56 hits under the frozen rule were all A-sections of 19th-century dictionaries
   (Johnson, Webster, "The readable dictionary"), decoding to `aaaa…` (entropy 0.3–0.9 bits). Rejected by the
   pre-registered readability criterion, made objective in PREREG Addendum B (entropy ≥ 2.5 bits).
+* **Fingerprint candidate pg61533 (Vail, *The American Electro-Magnetic Telegraph*, 1845), B3, W1/W2, numbers ≤150.**
+  F = 0.70, z = 7.2. The window is a run of repeated "A B C … Z" alphabet tables (the printing-telegraph section). Jittered
+  steps reach F = 0.61, an excess of only 0.09 (z = 3.4), versus an excess ≥ 0.44 for planted true sources. Rejected as a
+  degenerate region (PREREG Addendum C).
