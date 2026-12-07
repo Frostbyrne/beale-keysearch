@@ -30,7 +30,7 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
    *first* word after the previous one with that initial. Against the pamphlet's Declaration, only 34% of B3's 240
    such steps have this property, against 35% ± 3.5% for wrong keys. The best of 183 renumbered or shifted
    Declarations, even allowing ±1 counting slips, reaches 45%, matching the maximum over random windows of other
-   books (46%). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
+   books (46%). Against holarchic's own 1,311-word Declaration list, the list their nearest-forward encoder uses, B3 gives 35% (36% with ±1 tolerance). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
    something else: either a forward scan through a *different* text, or no key consultation at all.
    This test needs no plaintext model, so it can also search for that text: see the fingerprint search below.
 4. **Key-text search: no key text found** in **65,865 distinct texts and 4.6 billion words** available before 1885:
