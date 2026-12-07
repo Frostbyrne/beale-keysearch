@@ -1,0 +1,77 @@
+---
+title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof that B1 was built from the Declaration"
+---
+
+# The Beale ciphers B1 and B3: what a rigorous search rules out
+
+*A reproducible study. Code, data and every number on this page come from
+[github.com/Frostbyrne/beale-keysearch](https://github.com/Frostbyrne/beale-keysearch).*
+
+## Headline results
+
+1. **B1's numbers were chosen with the Declaration of Independence in hand, using the same miscounted
+   Declaration that B2's encoder used.** Decode B1 with that Declaration and you get three long alphabetic
+   runs: `aaabbcdeff`, `abbbccccdde` and `abcdefghiijklmmno`. We kept B1's exact number sequence and replaced the
+   Declaration with 1.46 million wrong keys (windows of 19th-century books). No wrong key produced a run longer
+   than 13. The fitted tail puts the chance of a run ≥17 at about **1.4×10⁻¹⁰ per wrong key**. Under the true
+   word count the runs disappear; they appear only under the pamphlet's miscounted numbering. So B1 cannot be
+   a book cipher on some other, unknown text that merely coincides with the Declaration. Whatever B1 is, it was
+   made from that particular miscounted Declaration. Outside the three runs, B1 shows no detectable link to the
+   Declaration (z = 1.2), so B1 is not a Declaration book cipher either.
+   This fills a gap stated explicitly in the two most recent studies (holarchic 2026; Hsieh, *Cryptologia* 2026):
+   neither had a likelihood for the Gillogly strings under "genuine with another key".
+2. **B3 shows no link to the Declaration** (alphabetic-increment z = −1.4 against the same wrong-key null; the best
+   of 183 shifted or renumbered Declaration variants is z = 2.1, about what the maximum of that many trials should give).
+   So B3 is the cipher for which a key-text search actually means something.
+3. **Key-text search: SEARCH_RESULT_PLACEHOLDER**
+
+## Why another Beale study
+
+Book-cipher "solutions" to Beale appear every year, and most are pattern-matching on noise. Prior computational
+searches (the largest: 8,594 Gutenberg texts, holarchic 2026) decoded each text from word 1, or from coarse
+500-word steps, under a single numbering convention. They had no tolerance for miscounting and no calibrated
+null. B2's own encoder miscounted the Declaration several times (Mateer, *Cryptologia* 2013), and OCR text adds
+word splits and merges, so a rigid decoder can miss the right key even when it is in the corpus.
+
+## Method
+
+* **Corpora** (texts available 1820–1885): Project Gutenberg English texts by authors born ≤1860 or died ≤1885, or
+  undated (40,536 texts); British Library 19th-century digitised books (English, dated ≤1885); Library of Congress
+  Selected Digitized Books (≤1885); Virginia newspapers from Chronicling America (pages dated ≤1885).
+* **Every start offset** in every text, under four numbering conventions: W1 (words, hyphenated compound = 1),
+  W2 (hyphen-split), W3 (every whitespace token, numerals included), and L (letter index).
+* **Stage 1** scores each decode with an English letter-quadgram model against the decode's *own* unigram
+  distribution (a likelihood ratio, so low-entropy junk such as tables of contents doesn't score well). Scores are
+  z-normalised within each text, at nested levels that use only cipher numbers ≤150/300/600/all, so a key whose
+  count drifts after word T is still found from its clean prefix.
+* **Stage 2** refines the top 5 offsets per text, convention and cipher with a drift-tolerant decoder: a
+  cumulative step function of word-count shifts (|shift| ≤ 12) fitted greedily, with a 4-nat penalty per change.
+* **Calibration**: refined scores of 6 random offsets per text give the null. Shuffled B1/B3 run through the
+  identical pipeline (on 1 text in 10) and give the family-wise threshold.
+* **Power**: on 1 text in 20, a synthetic cipher is planted, using that real (often OCR) text as its key, with a
+  B2-like encoder (preference for low numbers, ±1–2 errors, cumulative miscounts). The planted key must be
+  recovered by the identical pipeline under the frozen detection rule.
+* **Detection rule and held-out confirmation** were [pre-registered](https://github.com/Frostbyrne/beale-keysearch/blob/main/PREREG.md)
+  before the corpus results. Validation: under the pamphlet Declaration, B2 is found at the right offset
+  (stage-1 z = 6.7 with the drifting hyphen-joined count, 16.5 hyphen-split). After refinement it reads
+  `ihavedepositedinthecountfofbedford…` and passes the held-out test at z = 12.2.
+
+POWER_PLACEHOLDER
+
+## Limitations
+
+* A negative result covers only the corpora and conventions scanned. A private letter, an unprinted
+  manuscript, or a local almanac that was never digitised cannot be excluded.
+* The language model is English. A non-English plaintext, or a second layer of encryption on top of the book
+  cipher, would not be detected (prior work tested several such layers on the Declaration decode).
+* Power for B3-like names lists is lower than for prose, because names have weaker quadgram structure.
+
+## Reproduce
+
+```
+gcc -O3 -march=native -shared -fPIC -o src/libengine.so src/engine.c -lm
+python src/doi_coupling.py --extended <some 19th-century .txt files>   # result 1
+python src/scan.py gutenberg <parquet shard> out/pg_0                  # one shard of the search
+python src/aggregate.py results/summary.json 'results/artifacts/**/*.jsonl.gz'
+```
+The full search runs on free GitHub Actions runners (`.github/workflows/scan.yml`).
