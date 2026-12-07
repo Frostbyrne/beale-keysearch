@@ -53,6 +53,14 @@ def iter_books(source, path):
                 y = d["year"][i]
                 if y is not None and y > YEAR_MAX: continue
                 yield {"src": "loc", "id": d["lccn"][i], "title": (d["title"][i] or "")[:80], "year": y}, d["text"][i] or ""
+    elif source == "news":
+        for batch in pf.iter_batches(batch_size=256, columns=["id", "date", "file_name", "text"]):
+            d = batch.to_pydict()
+            for i in range(len(d["id"])):
+                dt = str(d["date"][i] or "")[:4]
+                y = int(dt) if dt.isdigit() else None
+                if y is None or y > YEAR_MAX or y < 1780: continue
+                yield {"src": "news", "id": d["file_name"][i], "title": d["id"][i], "year": y}, d["text"][i] or ""
     elif source == "bl":
         cols = ["record_id", "date", "title", "text", "pg", "Language_1"]
         cur, pages, meta = None, [], None

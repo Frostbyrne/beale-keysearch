@@ -26,6 +26,9 @@ jobs:
           if [ "${{ inputs.source }}" = "loc" ]; then
             f=$(printf "data/train_%05d.parquet" ${{ matrix.shard }})
             url="https://huggingface.co/datasets/storytracer/LoC-PD-Books/resolve/main/$f"
+          elif [ "${{ inputs.source }}" = "news" ]; then
+            f=$(sed -n "$(( ${{ matrix.shard }} + 1 ))p" data/news_vi.txt)
+            url="https://huggingface.co/datasets/PleIAs/US-PD-Newspapers/resolve/main/$f"
           elif [ "${{ inputs.source }}" = "bl" ]; then
             f=$(printf "data/train-%05d-of-00061.parquet" ${{ matrix.shard }})
             url="https://huggingface.co/datasets/biglam/blbooks-parquet/resolve/main/$f"
