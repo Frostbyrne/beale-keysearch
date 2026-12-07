@@ -1,0 +1,2 @@
+B3 {'n_variants': 183, 'best_tolerant': {'F_exact': 0.45, 'F_tol': 0.45416666666666666, 'numbering': 'plain', 'shift': 21}, 'null_tolerant': {'N': 169, 'mean': 0.3701429980276134, 'sd': 0.03441501980795567, 'max': 0.4583333333333333}}
+B1 {'n_variants': 183, 'best_tolerant': {'F_exact': 0.4125, 'F_tol': 0.4375, 'numbering': 'plain', 'shift': -18}, 'null_tolerant': {'N': 169, 'mean': 0.3342455621301775, 'sd': 0.053816478590477064, 'max': 0.5125}}

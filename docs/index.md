@@ -23,7 +23,17 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
 2. **B3 shows no link to the Declaration** (alphabetic-increment z = −1.4 against the same wrong-key null; the best
    of 183 shifted or renumbered Declaration variants is z = 2.1, about what the maximum of that many trials should give).
    So B3 is the cipher for which a key-text search actually means something.
-3. **Key-text search: no key text found** in 23,469 distinct Project Gutenberg texts (1.69 billion words; every start
+3. **B3 was not made by running a finger forward through the Declaration.** B3's numbers climb steadily (serial
+   correlation 0.62). That pattern led the best-fitting recent hoax model (holarchic 2026) to propose that B3 was
+   produced by scanning forward through the Declaration's first three pages for words with made-up initials.
+   That model makes a sharp, key-specific prediction: on each short ascending step, the new word must be the
+   *first* word after the previous one with that initial. Against the pamphlet's Declaration, only 34% of B3's 240
+   such steps have this property, against 35% ± 3.5% for wrong keys. The best of 183 renumbered or shifted
+   Declarations, even allowing ±1 counting slips, reaches 45%, matching the maximum over random windows of other
+   books (46%). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
+   something else: either a forward scan through a *different* text, or no key consultation at all.
+   This test needs no plaintext model, so it can also search for that text: see the fingerprint search below.
+4. **Key-text search: no key text found** in 23,469 distinct Project Gutenberg texts (1.69 billion words; every start
    offset; 4 numbering conventions; drift-tolerant decoding). Every hit flagged by the pre-registered rule, or by
    a more sensitive secondary rule, failed the held-out confirmation test. On the same corpus the pipeline recovers
    **85–91%** of planted B1-like keys and **59–74%** of planted B3-like keys (pre-registered rule / secondary rule).

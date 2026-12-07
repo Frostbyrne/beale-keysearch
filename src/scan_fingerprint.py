@@ -49,5 +49,33 @@ def main(null_texts):
         print(name, json.dumps(out[name]))
     json.dump(out, open(pathlib.Path(__file__).resolve().parent.parent / "results" / "scan_fingerprint_doi.json", "w"), indent=1)
 
+
+def robust(null_texts):
+    """F under all three Declaration numberings x global shifts -30..+30, exact and +-1-tolerant."""
+    D = json.load(open(pathlib.Path(__file__).resolve().parent.parent / "data" / "doi_numberings.json"))
+    def F_tol(key, cip, off, G=60, tol=1):
+        a, b = cip[:-1], cip[1:]; sel = (b > a) & (b - a <= G); a, b = a[sel] - 1 + off, b[sel] - 1 + off; h = 0
+        for x, y in zip(a, b):
+            if not (0 <= x < len(key) and 0 <= y < len(key)): continue
+            ok = False
+            for yy in range(y - tol, y + tol + 1):
+                if x < yy < len(key) and key[yy] < 26 and key[y] == key[yy] and all(key[j] != key[yy] for j in range(x + 1, yy)): ok = True
+            h += ok
+        return h / max(len(a), 1)
+    out = {}
+    for name in ("B3", "B1"):
+        cip = np.array(C[name]); cip = np.where(cip <= 1300, cip, 1); rows = []
+        for k, w in D.items():
+            key = np.array([ord(x[0].lower()) - 97 for x in w], dtype=np.int16)
+            pad = np.concatenate([np.full(40, 255, np.int16), key, np.full(40, 255, np.int16)])
+            for s in range(-30, 31): rows.append((F_tol(pad, cip, 40 + s, tol=0), F_tol(pad, cip, 40 + s, tol=1), k, s))
+        nul = [F_tol(text_key(p), cip, o, tol=1) for p in null_texts for o in range(0, len(text_key(p)) - 1400, 997)]
+        best = max(rows, key=lambda r: r[1])
+        out[name] = dict(n_variants=len(rows), best_tolerant=dict(F_exact=best[0], F_tol=best[1], numbering=best[2], shift=best[3]),
+                         null_tolerant=dict(N=len(nul), mean=float(np.mean(nul)), sd=float(np.std(nul)), max=float(np.max(nul))))
+        print(name, out[name])
+    json.dump(out, open(pathlib.Path(__file__).resolve().parent.parent / "results" / "scan_fingerprint_doi_robust.json", "w"), indent=1)
+
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    if sys.argv[1] == "--robust": robust(sys.argv[2:])
+    else: main(sys.argv[1:])
