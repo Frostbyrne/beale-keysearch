@@ -105,6 +105,23 @@ with the offset chosen on the first half of the cipher only and the second half 
 (z between −2.1 and 4.6, against the threshold of 5). For reference, B2 with its true key gives z = 12.2 and a
 held-out LLR of −0.36.
 
+## Forward-scan fingerprint search (plaintext-free)
+
+If B1 or B3 was produced by running a finger forward through *some* text, whether a hoaxer writing gibberish or a
+genuine encoder, that text shows the first-occurrence property on almost every short ascending step (F ≈ 0.9–1.0),
+whatever the plaintext. The search scores every offset of every text for this property ([pre-registered
+Addendum A](https://github.com/Frostbyrne/beale-keysearch/blob/main/PREREG.md)).
+
+| corpus | texts | max F, real B1 / B3 | planted scanning sources recovered (B1-like / B3-like) | candidates |
+|---|---|---|---|---|
+| Project Gutenberg | 25,800 | 0.697 / 0.705 | 91% / 95% (all reset rates, with miscounts) | 1, rejected (see below) |
+| Library of Congress ≤1885 | 42,396 | FP_LOC | FP_LOC_POWER | FP_LOC_CAND |
+
+The one formal candidate, B3 against Vail's *The American Electro-Magnetic Telegraph* (1845), sits in a run of
+repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as well, so the real steps' excess is only 0.09;
+true sources show an excess ≥ 0.44 (Addendum C). **Conclusion: no text in these corpora was forward-scanned to
+make B1 or B3.**
+
 ## Limitations
 
 * A negative result covers only the corpora and conventions scanned. A private letter, an unprinted
