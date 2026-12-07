@@ -1,0 +1,34 @@
+# Pre-registration: Beale B1/B3 key-text search
+
+Written and committed **before** any corpus-scale results were looked at (see git history for the timestamp).
+
+## Hypothesis under test
+H1: B1 and/or B3 is a word-initial (or letter-index) book cipher whose key text is in the scanned corpus
+(Project Gutenberg English texts by authors born ≤1860 or undated; Library of Congress Selected Digitized
+Books dated ≤1885), possibly with encoder miscounts or OCR-induced word-count drift.
+
+## Pipeline (frozen)
+* Conventions: W1 (whitespace words, hyphen-joined), W2 (hyphen-split), W3 (all whitespace tokens), L (letter index).
+  Every start offset in every text is scored (stage 1: English quadgram vs. the decode's own unigram model,
+  z-normalised within the book, at levels T = 150/300/600/all).
+* Top 5 offsets per (book, convention, cipher) are refined by the drift-tolerant stage 2 (cumulative shifts in
+  25-word segments up to word 600 and 100-word segments beyond, |shift| ≤ 12, acceptance penalty 4 nats),
+  giving R = mean LLR per quadgram. Six random offsets per (book, convention, cipher) are refined in the same way (per-book null).
+* Controls: shuffled B1/B3 (fixed seeds 101/103) on a deterministic 1-in-10 subset of books; planted synthetic
+  keys (B1-like prose, B3-like names list, B2-like encoder with miscounts) on a 1-in-20 subset.
+
+## Detection rule (frozen)
+For each hit, zR = (R − mean(nullR)) / sd(nullR), where mean and sd are taken over all random-offset refinements for that
+convention and cipher across the corpus.
+A hit becomes a **candidate** iff BOTH:
+1. zR exceeds the maximum zR attained by ANY shuffled-control hit in the same convention (empirical family-wise null), and
+2. R ≥ −1.0 (planted keys typically give R between −0.5 and +1; random keys about −1.8).
+
+A candidate counts as a **decipherment** only if it also passes a held-out test: refine using the quadgrams from the
+first half of the cipher only, then score the second half with the shifts frozen. The second-half score must exceed
+the null by ≥ 5σ (null = the same procedure on 200 random offsets of the same text), and the plaintext must be
+readable English (or a names list for B3) to a reader.
+
+## Power
+Power is reported as the planted-key recovery rate: the planted offset is the top refined hit (±12) AND the hit
+passes the candidate rule. A negative result is stated only for the corpus and conventions scanned, at the measured power.

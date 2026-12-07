@@ -1,0 +1,125 @@
+"""Scan one corpus shard for Beale B1/B3 key texts.
+
+For every book: four numbering conventions (W1 hyphen-joined words, W2 hyphen-split words,
+W3 all whitespace tokens, L letter index) x ciphers {B1, B3, B1shuf, B3shuf}. Stage 1 scores
+every start offset (C engine); the top-K offsets are refined with the drift-tolerant stage 2;
+NREF random offsets are refined too, giving a per-book null for the refined statistic.
+Planted-key power tests run on a deterministic 1-in-PLANT_EVERY subset of books.
+
+usage: scan.py SOURCE PARQUET OUT_PREFIX [--max-books N] [--procs P]
+SOURCE: gutenberg | loc
+"""
+import argparse, gzip, hashlib, json, os, sys, time, zlib
+import multiprocessing as mp
+import numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import bealelib as bl
+import plant
+
+K = 5; NREF = 6; SHUF_EVERY = 10; PLANT_EVERY = int(os.environ.get("BEALE_PLANT_EVERY", 20)); YEAR_MAX = int(os.environ.get("BEALE_YEAR_MAX", 1885))
+ROOT = bl.ROOT
+B = bl.CIPHERS
+def shuffled(name, seed):
+    r = np.random.default_rng(seed); a = np.array(B[name]); r.shuffle(a); return a.tolist()
+CIPH = {"B1": B["B1"], "B3": B["B3"], "B1shuf": shuffled("B1", 101), "B3shuf": shuffled("B3", 103)}
+PROSE = open(ROOT / "data" / "plant_prose.txt").read()
+PG_KEEP = None
+
+def strip_pg(t):
+    a = t.find("*** START"); b = t.find("*** END")
+    if a >= 0:
+        t = t[t.find("\n", a) + 1:b if b > a else None]
+    return t
+
+def iter_books(source, path):
+    import pyarrow.parquet as pq
+    global PG_KEEP
+    pf = pq.ParquetFile(path)
+    if source == "gutenberg":
+        PG_KEEP = PG_KEEP or json.load(open(ROOT / "data" / "pg_keep.json"))
+        for batch in pf.iter_batches(batch_size=64, columns=["id", "text"]):
+            for i, t in zip(batch.column("id").to_pylist(), batch.column("text").to_pylist()):
+                sid = str(i)
+                if sid not in PG_KEEP: continue
+                yield {"src": "pg", "id": sid, "title": PG_KEEP[sid], "year": None}, strip_pg(t)
+    elif source == "loc":
+        for batch in pf.iter_batches(batch_size=32, columns=["lccn", "title", "year", "text"]):
+            d = batch.to_pydict()
+            for i in range(len(d["lccn"])):
+                y = d["year"][i]
+                if y is not None and y > YEAR_MAX: continue
+                yield {"src": "loc", "id": d["lccn"][i], "title": (d["title"][i] or "")[:80], "year": y}, d["text"][i] or ""
+    else:
+        raise ValueError(source)
+
+def process(args):
+    meta, text = args
+    t0 = time.time()
+    raw = text.encode("utf-8", "ignore")
+    seed = zlib.crc32(meta["id"].encode())
+    rng = np.random.default_rng(seed)
+    rec = dict(meta); rec["res"] = {}; rec["plant"] = []
+    hists = {}
+    for conv in range(4):
+        key = bl.tokenize(raw, conv)
+        rec.setdefault("ntok", []).append(int(len(key)))
+        for cname, cip in CIPH.items():
+            if len(key) < max(cip) + 50: continue
+            if cname.endswith("shuf") and seed % SHUF_EVERY != 0: continue
+            h = np.zeros(bl.NLEV * bl.NBINS, dtype=np.int64)
+            n, hits, st = bl.score_tokens(key, cip, K=K, hist=h)
+            hists[(conv, cname)] = h
+            out = []
+            for ht in hits:
+                R, delta, ch = bl.refine(key, cip, ht["off"])
+                out.append([round(ht["z"], 3), ht["off"], ht["lev"], round(R, 4), ch,
+                            bl.decode_delta(key, cip, ht["off"], delta)[:60]])
+            nullR = []
+            for _ in range(NREF):
+                o = int(rng.integers(0, n))
+                nullR.append(round(bl.refine(key, cip, o)[0], 4))
+            rec["res"][f"{bl.CONVS[conv]}:{cname}"] = dict(n=n, maxz=[round(float(x), 3) for x in st[:, 2]],
+                                                         hits=out, nullR=nullR)
+    # planted-key power test (W1 tokens, recovered under W1)
+    if seed % PLANT_EVERY == 0:
+        key = bl.tokenize(raw, 0)
+        for kind, nmax, plen in (("B1like", 2906, 520), ("B3like", 975, 618)):
+            if len(key) < nmax + 100: continue
+            off = int(rng.integers(0, len(key) - nmax))
+            pt = plant.prose_text(rng, PROSE, plen) if kind == "B1like" else plant.names_text(rng, plen)
+            nums, info = plant.encode(key, off, pt, nmax, rng)
+            n, hits, st = bl.score_tokens(key, nums, K=K)
+            best = None
+            for ht in hits:
+                R, delta, ch = bl.refine(key, nums, ht["off"])
+                if best is None or R > best[1]: best = (ht["off"], R, ht["z"])
+            nullR = [bl.refine(key, nums, int(rng.integers(0, n)))[0] for _ in range(NREF)]
+            rec["plant"].append(dict(kind=kind, off=off, steps=len(info["steps"]), found_off=best[0],
+                                     R=round(best[1], 4), z1=round(best[2], 3),
+                                     hit=abs(best[0] - off) <= 12, nullR=[round(x, 4) for x in nullR]))
+    rec["sec"] = round(time.time() - t0, 2)
+    return rec, hists
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("source"); ap.add_argument("parquet"); ap.add_argument("out")
+    ap.add_argument("--max-books", type=int, default=0); ap.add_argument("--procs", type=int, default=os.cpu_count())
+    a = ap.parse_args()
+    H = {}
+    nb = 0; t0 = time.time()
+    def gen():
+        for i, x in enumerate(iter_books(a.source, a.parquet)):
+            if a.max_books and i >= a.max_books: break
+            yield x
+    with gzip.open(a.out + ".jsonl.gz", "wt") as f, mp.Pool(a.procs) as pool:
+        for rec, hists in pool.imap_unordered(process, gen(), chunksize=1):
+            f.write(json.dumps(rec) + "\n"); nb += 1
+            for k, v in hists.items():
+                kk = f"{bl.CONVS[k[0]]}:{k[1]}"
+                H[kk] = H.get(kk, 0) + v
+            if nb % 50 == 0: print(f"{nb} books {time.time()-t0:.0f}s", flush=True)
+    np.savez_compressed(a.out + "_hist.npz", **{k: v for k, v in H.items()})
+    print(f"done {nb} books in {time.time()-t0:.0f}s")
+
+if __name__ == "__main__":
+    main()

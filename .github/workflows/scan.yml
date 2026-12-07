@@ -1,0 +1,42 @@
+name: scan
+on:
+  workflow_dispatch:
+    inputs:
+      source: {description: "gutenberg | loc", required: true, default: loc}
+      shards: {description: "JSON list of shard indices", required: true, default: "[1]"}
+      max_books: {description: "0 = all", required: false, default: "0"}
+      tag: {description: "run tag", required: false, default: "run"}
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(github.event.inputs.shards) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pyarrow
+      - run: gcc -O3 -march=x86-64-v3 -shared -fPIC -o src/libengine.so src/engine.c -lm
+      - name: download shard
+        run: |
+          if [ "${{ inputs.source }}" = "loc" ]; then
+            f=$(printf "data/train_%05d.parquet" ${{ matrix.shard }})
+            url="https://huggingface.co/datasets/storytracer/LoC-PD-Books/resolve/main/$f"
+          else
+            f=$(sed -n "$(( ${{ matrix.shard }} + 1 ))p" data/pg_shards.txt)
+            url="https://huggingface.co/datasets/manu/project_gutenberg/resolve/main/$f"
+          fi
+          curl -sSL --retry 5 -o shard.parquet "$url"; ls -la shard.parquet
+      - name: scan
+        run: |
+          mkdir -p out
+          python src/scan.py ${{ inputs.source }} shard.parquet out/${{ inputs.source }}_${{ matrix.shard }} --max-books ${{ inputs.max_books }} --procs $(nproc)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.tag }}-${{ inputs.source }}-${{ matrix.shard }}
+          path: out/
+          retention-days: 30
