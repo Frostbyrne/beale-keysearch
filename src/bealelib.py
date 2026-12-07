@@ -44,3 +44,13 @@ def decode_delta(key, cip, off, delta, segw=25):
         p = off + c - 1 + delta[_lib.seg_of(int(c), segw)]
         out.append(chr(97 + key[p]) if 0 <= p < len(key) and key[p] < 26 else "?")
     return "".join(out)
+
+_lib.fingerprint_book.restype = ctypes.c_int
+def fingerprint(key, cip, K=5, G=60, cover=None):
+    cip = np.ascontiguousarray(cip, dtype=np.int32); key = np.ascontiguousarray(key, dtype=np.uint8)
+    cover = int(cip.max()) if cover is None else cover
+    top = np.zeros(K * 4, dtype=np.float32); stats = np.zeros(NLEV * 3, dtype=np.float64); ns = ctypes.c_int()
+    n = _lib.fingerprint_book(key.ctypes.data_as(P(ctypes.c_ubyte)), len(key), cip.ctypes.data_as(P(ctypes.c_int)), len(cip),
+                              cover, G, K, top.ctypes.data_as(P(ctypes.c_float)), stats.ctypes.data_as(P(ctypes.c_double)), ctypes.byref(ns))
+    t = top.reshape(K, 4)
+    return n, [dict(z=float(a), off=int(b), lev=int(c), F=float(d)) for a, b, c, d in t if b >= 0], stats.reshape(NLEV, 3), ns.value

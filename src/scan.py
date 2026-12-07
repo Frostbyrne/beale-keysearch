@@ -97,6 +97,32 @@ def iter_books(source, path):
     else:
         raise ValueError(source)
 
+MODE = "full"
+
+def fp_part(raw, rng, seed, rec):
+    """Forward-scan fingerprint search (PREREG addendum A) + planted scanning encoders for power."""
+    rec["fp"] = {}; rec["fp_plant"] = []
+    for conv in range(4):
+        key = bl.tokenize(raw, conv)
+        for cname, cip in CIPH.items():
+            if len(key) < max(cip) + 50: continue
+            if cname.endswith("shuf") and seed % SHUF_EVERY != 0: continue
+            n, hits, st, ns = bl.fingerprint(key, cip, K=K)
+            rec["fp"][f"{bl.CONVS[conv]}:{cname}"] = dict(n=n, ns=ns, mean=[round(float(x), 4) for x in st[:, 0]],
+                sd=[round(float(x), 4) for x in st[:, 1]], maxz=[round(float(x), 3) for x in st[:, 2]],
+                hits=[[round(h["z"], 3), h["off"], h["lev"], round(h["F"], 4)] for h in hits])
+    if seed % PLANT_EVERY == 0:
+        key = bl.tokenize(raw, 0)
+        for kind, nmax, plen in (("B1scan", 2906, 520), ("B3scan", 975, 618)):
+            if len(key) < nmax + 100: continue
+            off = int(rng.integers(0, len(key) - nmax))
+            reset = float(rng.choice([0.01, 0.1, 0.3, 0.65]))
+            nums = plant.encode_scan(key, off, plen, nmax, rng, reset=reset, nsteps_mean=2.0)
+            n, hits, st, ns = bl.fingerprint(key, nums, K=K)
+            h = hits[0]
+            rec["fp_plant"].append(dict(kind=kind, reset=reset, off=off, found=h["off"], z=round(h["z"], 3), F=round(h["F"], 4),
+                                        hit=abs(h["off"] - off) <= 12))
+
 def process(args):
     meta, text = args
     t0 = time.time()
@@ -106,6 +132,10 @@ def process(args):
     rec = dict(meta); rec["res"] = {}; rec["plant"] = []
     rec["h"] = hashlib.sha1(raw).hexdigest()[:16]
     hists = {}
+    fp_part(raw, rng, seed, rec)
+    if MODE == "fp":
+        rec["sec"] = round(time.time() - t0, 2)
+        return rec, hists
     for conv in range(4):
         key = bl.tokenize(raw, conv)
         rec.setdefault("ntok", []).append(int(len(key)))
@@ -152,8 +182,10 @@ def main():
     ap.add_argument("--max-books", type=int, default=0); ap.add_argument("--procs", type=int, default=os.cpu_count())
     ap.add_argument("--part", type=int, default=0); ap.add_argument("--nparts", type=int, default=1)
     ap.add_argument("--ids", default="")
+    ap.add_argument("--mode", default="full", choices=["full", "fp"])
     a = ap.parse_args()
-    global IDS
+    global IDS, MODE
+    MODE = a.mode
     IDS = set(json.load(open(a.ids))) if a.ids else None
     H = {}
     nb = 0; t0 = time.time()

@@ -32,3 +32,15 @@ readable English (or a names list for B3) to a reader.
 ## Power
 Power is reported as the planted-key recovery rate: the planted offset is the top refined hit (±12) AND the hit
 passes the candidate rule. A negative result is stated only for the corpus and conventions scanned, at the measured power.
+
+## Addendum A (2026-12-07, written before running it): forward-scan fingerprint search
+Motivation (found after the main search was frozen): B3 has strong ascending serial structure, but against the
+Declaration it shows no "first occurrence after the previous word" property (F at chance under every numbering
+and shift; `src/scan_fingerprint.py`). If B3's numbers were produced by scanning forward through SOME text, that
+text shows a high F, whatever the plaintext is (gibberish included).
+* Statistic: for each start offset, F_T = share of ascending cipher steps (gap ≤ 60, both numbers ≤ T, T = 150/300/600/all)
+  whose target word is the first word after the previous word with the same initial letter. Computed for B1 and B3
+  under W1/W2/W3/L, with shuffled B1/B3 as controls (the same 1-in-10 subset).
+* Candidate: per-book z of F_T exceeds the maximum over all shuffled-control hits in that convention, AND F ≥ 0.70.
+* Confirmation: choose the offset on steps from the first half of the cipher only, then compute F on the second half's steps; it
+  must exceed the per-text null (200 random offsets) by ≥ 5σ.

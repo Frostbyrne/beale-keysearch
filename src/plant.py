@@ -54,3 +54,27 @@ def encode(key_tokens, off, plain, nmax, rng, lam=250.0, err=0.04, nsteps_mean=2
         if rng.random() < err: n += int(rng.choice([-2, -1, 1, 2]))
         nums.append(max(1, n))
     return nums, {"steps": steps}
+
+def encode_scan(key_tokens, off, n_letters, nmax, rng, reset=0.05, letters="gibberish", prose=None, nsteps_mean=0.0, maxstep=5):
+    """Forward-scanning encoder (the hoax model of holarchic 2026, also a plausible genuine encoder): keep a finger
+    on the page, move forward to the next word with the wanted initial, occasionally lose your place (jump to a
+    random word). Letters: uniform gibberish, or English from `prose`."""
+    win = key_tokens[off:off + nmax]
+    k = rng.poisson(nsteps_mean)
+    steps = sorted((int(rng.integers(1, nmax)), int(rng.choice([-1, 1]) * rng.integers(1, maxstep + 1))) for _ in range(k))
+    def enc_count(p): return p + sum(s for at, s in steps if p >= at)
+    if letters == "gibberish":
+        seq = rng.integers(0, 26, n_letters)
+    else:
+        s0 = rng.integers(0, len(prose) - n_letters); seq = [ord(c) - 97 for c in prose[s0:s0 + n_letters]]
+    p = int(rng.integers(0, nmax)); nums = []
+    for L in seq:
+        if rng.random() < reset: p = int(rng.integers(0, nmax))
+        q = p + 1
+        while q < nmax and win[q] != L: q += 1
+        if q >= nmax:
+            q = 0
+            while q < nmax and win[q] != L: q += 1
+            if q >= nmax: q = int(rng.integers(0, nmax))
+        p = q; nums.append(enc_count(q + 1))
+    return nums

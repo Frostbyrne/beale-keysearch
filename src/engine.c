@@ -263,3 +263,61 @@ double refine(const unsigned char *key, int nk, const int *cip, int nc, int o, i
     free(x); free(used); free(tmp);
     return cur;
 }
+
+// ---------------- Forward-scan fingerprint (PREREG addendum A) ----------------
+// For ascending steps a->b (b>a, b-a<=G), "first occurrence" holds at offset o iff the previous word with the same
+// initial as key[o+b-1] lies at or before o+a-1. prev[] is precomputed once per text, so each step costs O(1).
+// Outputs as in score_book: top-K (z, off, level, F), stats per level (mean, sd, maxz).
+int fingerprint_book(const unsigned char *key, int nk, const int *cip, int nc, int cover, int G,
+                     int K, float *top, double *stats, int *nsteps_out) {
+    int nwin = nk - cover + 1;
+    if (nwin <= 0) return 0;
+    int *prev = (int *)malloc(sizeof(int) * nk); int last[27];
+    for (int k = 0; k < 27; k++) last[k] = -1;
+    for (int p = 0; p < nk; p++) { int c = key[p] < 26 ? key[p] : 26; prev[p] = (c < 26) ? last[c] : 1 << 30; last[c] = p; }
+    int *sa = (int *)malloc(sizeof(int) * nc), *sb = (int *)malloc(sizeof(int) * nc), *sl = (int *)malloc(sizeof(int) * nc);
+    int ns = 0, cnt[NLEV] = {0};
+    for (int i = 0; i + 1 < nc; i++) {
+        int a = cip[i], b = cip[i + 1];
+        if (b <= a || b - a > G) continue;
+        int mx = b, l = -1;
+        for (int q = 0; q < NLEV; q++) if (mx <= LEVELS[q]) { l = q; break; }
+        sa[ns] = a - 1; sb[ns] = b - 1; sl[ns] = l; ns++;
+        for (int q = l; q < NLEV; q++) cnt[q]++;
+    }
+    *nsteps_out = ns;
+    float *sc = (float *)malloc(sizeof(float) * (size_t)nwin * NLEV);
+    for (int o = 0; o < nwin; o++) {
+        int h[NLEV] = {0};
+        for (int s = 0; s < ns; s++) {
+            int pb = o + sb[s];
+            if (key[pb] < 26 && prev[pb] <= o + sa[s]) h[sl[s]]++;
+        }
+        int acc = 0;
+        for (int q = 0; q < NLEV; q++) { acc += h[q]; sc[(size_t)o * NLEV + q] = cnt[q] ? (float)acc / cnt[q] : -99.f; }
+    }
+    double mean[NLEV], sd[NLEV];
+    for (int q = 0; q < NLEV; q++) {
+        double m = 0, m2 = 0; int k = 0;
+        for (int o = 0; o < nwin; o++) { double v = sc[(size_t)o * NLEV + q]; if (v < -98) continue; k++; double d = v - m; m += d / k; m2 += d * (v - m); }
+        mean[q] = m; sd[q] = (k > 1 && m2 > 0) ? sqrt(m2 / (k - 1)) : 1.0;
+        stats[q * 3] = m; stats[q * 3 + 1] = sd[q]; stats[q * 3 + 2] = -99;
+    }
+    for (int k = 0; k < K; k++) { top[k * 4] = -99; top[k * 4 + 1] = -1; top[k * 4 + 2] = -1; top[k * 4 + 3] = 0; }
+    for (int o = 0; o < nwin; o++) {
+        float best = -99; int bl = -1;
+        for (int q = 0; q < NLEV; q++) {
+            float v = sc[(size_t)o * NLEV + q];
+            if (v < -98 || cnt[q] < 20) continue;
+            float z = (float)((v - mean[q]) / sd[q]);
+            if (z > stats[q * 3 + 2]) stats[q * 3 + 2] = z;
+            if (z > best) { best = z; bl = q; }
+        }
+        if (bl < 0 || best <= top[(K - 1) * 4]) continue;
+        int pos = K - 1;
+        while (pos > 0 && top[(pos - 1) * 4] < best) { memcpy(&top[pos * 4], &top[(pos - 1) * 4], 4 * sizeof(float)); pos--; }
+        top[pos * 4] = best; top[pos * 4 + 1] = (float)o; top[pos * 4 + 2] = (float)bl; top[pos * 4 + 3] = sc[(size_t)o * NLEV + bl];
+    }
+    free(prev); free(sa); free(sb); free(sl); free(sc);
+    return nwin;
+}
