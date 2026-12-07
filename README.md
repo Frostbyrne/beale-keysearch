@@ -24,8 +24,8 @@ Write-up: **https://frostbyrne.github.io/beale-keysearch/**
 |---|---|---|
 | Project Gutenberg (authors born ≤1860, or undated) | 25,798 distinct, 1.86 billion words | done: no key |
 | Library of Congress Selected Digitized Books | 42,396 (2.91 billion words) | done: no key |
-| British Library 19th-century books | (filtered to English, ≤1885) | queued |
-| Chronicling America, Virginia newspapers (pages ≤1885) | | queued |
+| British Library digitised books (English, ≤1885) | 25,392 (2.13 billion words) | done: no key |
+| Chronicling America, Virginia newspapers (pages ≤1885) | | running |
 
 ## What's here
 

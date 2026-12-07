@@ -33,14 +33,13 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
    books (46%). Against holarchic's own 1,311-word Declaration list, the list their nearest-forward encoder uses, B3 gives 35% (36% with ±1 tolerance). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
    something else: either a forward scan through a *different* text, or no key consultation at all.
    This test needs no plaintext model, so it can also search for that text: see the fingerprint search below.
-4. **Key-text search: no key text found** in **68,194 distinct texts and 4.8 billion words** available before 1885:
-   25,798 Project Gutenberg texts (1.86 billion words) and 42,396 Library of Congress books dated ≤1885 (2.91 billion
-   words of OCR). Every start offset was scored, under 4 numbering conventions, with drift-tolerant decoding. Every
+4. **Key-text search: no key text found** in **93,586 distinct texts and 6.9 billion words** available before 1885:
+   25,798 Project Gutenberg texts (1.86 billion words), 42,396 Library of Congress books dated ≤1885 (2.91 billion
+   words of OCR) and 25,392 British Library books dated ≤1885 (2.13 billion words of OCR). Every start offset was scored, under 4 numbering conventions, with drift-tolerant decoding. Every
    non-degenerate hit flagged by the pre-registered rule, or by a more sensitive secondary rule, failed the blind
    held-out test. On these same corpora the pipeline recovers **85–93%** of planted B1-like keys and **59–74%** of
    planted B3-like keys: 100% when the encoder made no miscounts, falling as miscounts accumulate (Figure 2).
-   British Library and Virginia newspaper scans, and the forward-scan fingerprint search, are running; this page
-   is updated as they finish.
+   The Virginia newspaper scan (Chronicling America pages ≤1885) is running; this page is updated when it finishes.
 
 ## Why another Beale study
 
@@ -116,6 +115,7 @@ Addendum A](https://github.com/Frostbyrne/beale-keysearch/blob/main/PREREG.md)).
 |---|---|---|---|---|
 | Project Gutenberg | 25,800 | 0.697 / 0.705 | 91% / 95% (all reset rates, with miscounts) | 1, rejected (see below) |
 | Library of Congress ≤1885 | 42,396 | 0.697 / 0.682 | 92.5% / 96.4% | 0 |
+| British Library ≤1885 | 25,423 | 0.697 / 0.653 | 94.4% / 97.0% | 0 |
 
 The one formal candidate, B3 against Vail's *The American Electro-Magnetic Telegraph* (1845), sits in a run of
 repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as well, so the real steps' excess is only 0.09;

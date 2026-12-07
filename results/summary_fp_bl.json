@@ -1,0 +1,1829 @@
+{
+ "n_books": {
+  "bl": 25423
+ },
+ "conventions": {
+  "W1": {
+   "threshold_z": 6.328,
+   "B1": {
+    "n_hits": 120470,
+    "max_z": 6.373,
+    "max_F": 0.6667,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.373,
+      "F": 0.6528,
+      "src": "bl",
+      "id": "000557697",
+      "title": "The Poetical Works of Lord Byron. Collected and arranged wit",
+      "year": 1859,
+      "off": 597594,
+      "lev": 1
+     },
+     {
+      "z": 6.331,
+      "F": 0.64,
+      "src": "bl",
+      "id": "001697802",
+      "title": "Huddersfield: its history and natural history ... Second edi",
+      "year": 1868,
+      "off": 12947,
+      "lev": 2
+     },
+     {
+      "z": 6.236,
+      "F": 0.6234,
+      "src": "bl",
+      "id": "000528027",
+      "title": "A Companion to the Liverpool Museum, containing a brief desc",
+      "year": 1809,
+      "off": 28001,
+      "lev": 3
+     },
+     {
+      "z": 6.228,
+      "F": 0.6267,
+      "src": "bl",
+      "id": "003193275",
+      "title": "Russian Wars with Turkey ... With ... maps",
+      "year": 1877,
+      "off": 91000,
+      "lev": 2
+     },
+     {
+      "z": 6.219,
+      "F": 0.6389,
+      "src": "bl",
+      "id": "002122240",
+      "title": "The Indian gold-mining industry, its present condition and i",
+      "year": 1883,
+      "off": 19753,
+      "lev": 1
+     },
+     {
+      "z": 6.211,
+      "F": 0.6515,
+      "src": "bl",
+      "id": "000600833",
+      "title": "A Topographical Dictionary of the United Kingdom ... accompa",
+      "year": 1829,
+      "off": 519730,
+      "lev": 0
+     },
+     {
+      "z": 6.208,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "000528848",
+      "title": "The Parisians ... With illustrations by S. Hall [With a pref",
+      "year": 1873,
+      "off": 113968,
+      "lev": 0
+     },
+     {
+      "z": 6.187,
+      "F": 0.6234,
+      "src": "bl",
+      "id": "000873947",
+      "title": "Waterloo, a poem. With notes ... Second edition, with additi",
+      "year": 1816,
+      "off": 4809,
+      "lev": 3
+     },
+     {
+      "z": 6.184,
+      "F": 0.6515,
+      "src": "bl",
+      "id": "002157705",
+      "title": "A Topographical Dictionary of Wales ... with an appendix, de",
+      "year": 1843,
+      "off": 28700,
+      "lev": 0
+     },
+     {
+      "z": 6.14,
+      "F": 0.6389,
+      "src": "bl",
+      "id": "000899005",
+      "title": "The History of Delaware County, Iowa, containing a history o",
+      "year": 1878,
+      "off": 203557,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 125740,
+    "max_z": 6.229,
+    "max_F": 0.625,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.229,
+      "F": 0.5708,
+      "src": "bl",
+      "id": "001578612",
+      "title": "Sketches of life and sport in South-Eastern Africa. Edited b",
+      "year": 1870,
+      "off": 440,
+      "lev": 3
+     },
+     {
+      "z": 6.059,
+      "F": 0.5814,
+      "src": "bl",
+      "id": "000052379",
+      "title": "Index",
+      "year": 1859,
+      "off": 98384,
+      "lev": 1
+     },
+     {
+      "z": 6.041,
+      "F": 0.6193,
+      "src": "bl",
+      "id": "000893393",
+      "title": "Five Weeks in Iceland",
+      "year": 1880,
+      "off": 30277,
+      "lev": 0
+     },
+     {
+      "z": 6.013,
+      "F": 0.5721,
+      "src": "bl",
+      "id": "000713680",
+      "title": "Tour in France, Italy, and Switzerland, during the years 184",
+      "year": 1843,
+      "off": 31530,
+      "lev": 1
+     },
+     {
+      "z": 6.006,
+      "F": 0.5721,
+      "src": "bl",
+      "id": "002972260",
+      "title": "Travels in the Morea, Albania and other parts of the Ottoman",
+      "year": 1813,
+      "off": 218366,
+      "lev": 1
+     },
+     {
+      "z": 5.995,
+      "F": 0.5814,
+      "src": "bl",
+      "id": "003005521",
+      "title": "Semilasso in Africa. Adventures in Algiers, and other parts ",
+      "year": 1837,
+      "off": 9180,
+      "lev": 1
+     },
+     {
+      "z": 5.989,
+      "F": 0.5721,
+      "src": "bl",
+      "id": "000878968",
+      "title": "The Half-Century; or, a History of changes that have taken p",
+      "year": 1851,
+      "off": 49802,
+      "lev": 1
+     },
+     {
+      "z": 5.934,
+      "F": 0.6047,
+      "src": "bl",
+      "id": "000558131",
+      "title": "Childe Harold's Pilgrimage. A romaunt [With a portrait.]",
+      "year": 1854,
+      "off": 62222,
+      "lev": 1
+     },
+     {
+      "z": 5.929,
+      "F": 0.608,
+      "src": "bl",
+      "id": "004000331",
+      "title": "The American Statesman: a political history ... With an appe",
+      "year": 1855,
+      "off": 470726,
+      "lev": 0
+     },
+     {
+      "z": 5.92,
+      "F": 0.5542,
+      "src": "bl",
+      "id": "000440811",
+      "title": "Sherman and his Campaigns: a military biography [With maps a",
+      "year": 1865,
+      "off": 22108,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 12110,
+    "max_z": 6.273,
+    "max_F": 0.6415,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.273,
+      "F": 0.619,
+      "src": "bl",
+      "id": "002819863",
+      "title": "The Greece of the Greeks",
+      "year": 1845,
+      "off": 62478,
+      "lev": 3
+     },
+     {
+      "z": 6.107,
+      "F": 0.619,
+      "src": "bl",
+      "id": "000348774",
+      "title": "Travels in Malta and Sicily, with sketches of Gibraltar, in ",
+      "year": 1831,
+      "off": 147835,
+      "lev": 3
+     },
+     {
+      "z": 6.1,
+      "F": 0.6349,
+      "src": "bl",
+      "id": "001648772",
+      "title": "Lahore to Y\u0101rkand. Incidents of the route and natural histor",
+      "year": 1873,
+      "off": 89518,
+      "lev": 3
+     },
+     {
+      "z": 6.026,
+      "F": 0.619,
+      "src": "bl",
+      "id": "001028596",
+      "title": "Annals of the town of Warren; with the early history of St. ",
+      "year": 1851,
+      "off": 125564,
+      "lev": 3
+     },
+     {
+      "z": 5.932,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "001476998",
+      "title": "The Campaign of 1815; or, a narrative of the military operat",
+      "year": 1818,
+      "off": 22595,
+      "lev": 1
+     },
+     {
+      "z": 5.919,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003586871",
+      "title": "Eldorado; or, Adventures in the path of Empire: comprising a",
+      "year": 1850,
+      "off": 27102,
+      "lev": 1
+     },
+     {
+      "z": 5.901,
+      "F": 0.6415,
+      "src": "bl",
+      "id": "002794934",
+      "title": "Patton's Concise History of the American People, from the di",
+      "year": 1876,
+      "off": 39178,
+      "lev": 0
+     },
+     {
+      "z": 5.888,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003943349",
+      "title": "The Recovery of Jerusalem. A narrative of exploration and di",
+      "year": 1871,
+      "off": 100827,
+      "lev": 1
+     },
+     {
+      "z": 5.888,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "000533686",
+      "title": "Travels in Nubia",
+      "year": 1822,
+      "off": 18521,
+      "lev": 1
+     },
+     {
+      "z": 5.833,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "001410814",
+      "title": "Dr. Gheist, an autobiography from the Midlands [The preface ",
+      "year": 1881,
+      "off": 13363,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 12630,
+    "max_z": 6.328,
+    "max_F": 0.5743,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.328,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "003734248",
+      "title": "The New World in 1859. Being the United States and Canada, i",
+      "year": 1859,
+      "off": 94330,
+      "lev": 0
+     },
+     {
+      "z": 6.317,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "000487152",
+      "title": "A General Gazetteer, in miniature ... The whole revised ... ",
+      "year": 1869,
+      "off": 451370,
+      "lev": 0
+     },
+     {
+      "z": 6.263,
+      "F": 0.55,
+      "src": "bl",
+      "id": "003617976",
+      "title": "Historical Notes. 1509-1714",
+      "year": 1856,
+      "off": 4645,
+      "lev": 3
+     },
+     {
+      "z": 6.137,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "001493885",
+      "title": "Mine Own People [A novel.]",
+      "year": 1884,
+      "off": 164756,
+      "lev": 0
+     },
+     {
+      "z": 5.989,
+      "F": 0.5446,
+      "src": "bl",
+      "id": "003617974",
+      "title": "The Ancient Exchequer of England, the Treasury, and origin o",
+      "year": 1848,
+      "off": 47529,
+      "lev": 0
+     },
+     {
+      "z": 5.936,
+      "F": 0.5398,
+      "src": "bl",
+      "id": "000093227",
+      "title": "Sweet Idolatry [A novel.]",
+      "year": 1875,
+      "off": 47568,
+      "lev": 1
+     },
+     {
+      "z": 5.855,
+      "F": 0.525,
+      "src": "bl",
+      "id": "000050640",
+      "title": "A Handbook to the Colony of New South Wales [With a map.]",
+      "year": 1868,
+      "off": 545,
+      "lev": 3
+     },
+     {
+      "z": 5.836,
+      "F": 0.531,
+      "src": "bl",
+      "id": "003094343",
+      "title": "Eight Years in Canada, embracing a review of the administrat",
+      "year": 1847,
+      "off": 3918,
+      "lev": 1
+     },
+     {
+      "z": 5.836,
+      "F": 0.5333,
+      "src": "bl",
+      "id": "001684859",
+      "title": "History of Knox County, Ohio ... Illustrated",
+      "year": 1881,
+      "off": 488290,
+      "lev": 3
+     },
+     {
+      "z": 5.798,
+      "F": 0.525,
+      "src": "bl",
+      "id": "003195052",
+      "title": "My Diary in India, in the year 1858-9. With illustrations",
+      "year": 1860,
+      "off": 122500,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "W2": {
+   "threshold_z": 6.33,
+   "B1": {
+    "n_hits": 120515,
+    "max_z": 6.986,
+    "max_F": 0.6818,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.986,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "000610424",
+      "title": "Syria, the Holy Land, Asia Minor, &c, illustrated. In a seri",
+      "year": 1853,
+      "off": 131336,
+      "lev": 1
+     },
+     {
+      "z": 6.776,
+      "F": 0.6818,
+      "src": "bl",
+      "id": "003447835",
+      "title": "The Recent Origin of Man, as illustrated by geology and the ",
+      "year": 1875,
+      "off": 250370,
+      "lev": 0
+     },
+     {
+      "z": 6.534,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "000557697",
+      "title": "The Poetical Works of Lord Byron. Collected and arranged wit",
+      "year": 1859,
+      "off": 599696,
+      "lev": 3
+     },
+     {
+      "z": 6.346,
+      "F": 0.6364,
+      "src": "bl",
+      "id": "002300851",
+      "title": "Display: a novel",
+      "year": 1855,
+      "off": 67588,
+      "lev": 3
+     },
+     {
+      "z": 6.219,
+      "F": 0.6267,
+      "src": "bl",
+      "id": "003510626",
+      "title": "The Hand-Book of India, a guide to the stranger and the trav",
+      "year": 1844,
+      "off": 168543,
+      "lev": 2
+     },
+     {
+      "z": 6.216,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "001697802",
+      "title": "Huddersfield: its history and natural history ... Second edi",
+      "year": 1868,
+      "off": 13020,
+      "lev": 0
+     },
+     {
+      "z": 6.176,
+      "F": 0.6267,
+      "src": "bl",
+      "id": "000873947",
+      "title": "Waterloo, a poem. With notes ... Second edition, with additi",
+      "year": 1816,
+      "off": 4833,
+      "lev": 2
+     },
+     {
+      "z": 6.155,
+      "F": 0.6515,
+      "src": "bl",
+      "id": "002157705",
+      "title": "A Topographical Dictionary of Wales ... with an appendix, de",
+      "year": 1843,
+      "off": 29029,
+      "lev": 0
+     },
+     {
+      "z": 6.142,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "001938663",
+      "title": "The Christian Year, etc",
+      "year": 1880,
+      "off": 7090,
+      "lev": 0
+     },
+     {
+      "z": 6.084,
+      "F": 0.6389,
+      "src": "bl",
+      "id": "003317554",
+      "title": "The Lady of the Lake ... The fifth edition",
+      "year": 1810,
+      "off": 30929,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 125755,
+    "max_z": 6.416,
+    "max_F": 0.6193,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.416,
+      "F": 0.5953,
+      "src": "bl",
+      "id": "003512490",
+      "title": "Discoveries in Australia; with an account of the coasts and ",
+      "year": 1846,
+      "off": 40940,
+      "lev": 1
+     },
+     {
+      "z": 6.134,
+      "F": 0.5625,
+      "src": "bl",
+      "id": "001092473",
+      "title": "The St. Lawrence Pilot ... Fourth edition",
+      "year": 1882,
+      "off": 138536,
+      "lev": 3
+     },
+     {
+      "z": 6.011,
+      "F": 0.6193,
+      "src": "bl",
+      "id": "000893393",
+      "title": "Five Weeks in Iceland",
+      "year": 1880,
+      "off": 30542,
+      "lev": 0
+     },
+     {
+      "z": 6.0,
+      "F": 0.5625,
+      "src": "bl",
+      "id": "003005521",
+      "title": "Semilasso in Africa. Adventures in Algiers, and other parts ",
+      "year": 1837,
+      "off": 9257,
+      "lev": 3
+     },
+     {
+      "z": 5.985,
+      "F": 0.5721,
+      "src": "bl",
+      "id": "000878968",
+      "title": "The Half-Century; or, a History of changes that have taken p",
+      "year": 1851,
+      "off": 49976,
+      "lev": 1
+     },
+     {
+      "z": 5.984,
+      "F": 0.5542,
+      "src": "bl",
+      "id": "001091668",
+      "title": "South American pilot. Part I. The east coast of South Americ",
+      "year": 1864,
+      "off": 77804,
+      "lev": 3
+     },
+     {
+      "z": 5.917,
+      "F": 0.586,
+      "src": "bl",
+      "id": "000262670",
+      "title": "Poets' Corner: a manual for students in English poetry. With",
+      "year": 1868,
+      "off": 122297,
+      "lev": 1
+     },
+     {
+      "z": 5.916,
+      "F": 0.586,
+      "src": "bl",
+      "id": "000262671",
+      "title": "Poets' Corner: a manual for students in English poetry. With",
+      "year": 1884,
+      "off": 122304,
+      "lev": 1
+     },
+     {
+      "z": 5.903,
+      "F": 0.5583,
+      "src": "bl",
+      "id": "001458477",
+      "title": "A course of three lectures on the history of Poland, etc",
+      "year": 1843,
+      "off": 30215,
+      "lev": 3
+     },
+     {
+      "z": 5.873,
+      "F": 0.5574,
+      "src": "bl",
+      "id": "001888248",
+      "title": "Dictionary of Geography, etc. New edition, revised to August",
+      "year": 1877,
+      "off": 257930,
+      "lev": 2
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 12110,
+    "max_z": 6.109,
+    "max_F": 0.6415,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.109,
+      "F": 0.619,
+      "src": "bl",
+      "id": "003966698",
+      "title": "The Dark woman : or, The Days of the Prince Regent",
+      "year": 1862,
+      "off": 77202,
+      "lev": 3
+     },
+     {
+      "z": 5.945,
+      "F": 0.6032,
+      "src": "bl",
+      "id": "002819863",
+      "title": "The Greece of the Greeks",
+      "year": 1845,
+      "off": 62708,
+      "lev": 3
+     },
+     {
+      "z": 5.91,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003586871",
+      "title": "Eldorado; or, Adventures in the path of Empire: comprising a",
+      "year": 1850,
+      "off": 27364,
+      "lev": 1
+     },
+     {
+      "z": 5.899,
+      "F": 0.6415,
+      "src": "bl",
+      "id": "002794934",
+      "title": "Patton's Concise History of the American People, from the di",
+      "year": 1876,
+      "off": 39323,
+      "lev": 0
+     },
+     {
+      "z": 5.898,
+      "F": 0.6032,
+      "src": "bl",
+      "id": "001454298",
+      "title": "The Grecian history, from the earliest state, to the death o",
+      "year": 1809,
+      "off": 84552,
+      "lev": 3
+     },
+     {
+      "z": 5.895,
+      "F": 0.6415,
+      "src": "bl",
+      "id": "000456592",
+      "title": "A Voyage in the 'Sunbeam' ... Seventh edition",
+      "year": 1878,
+      "off": 108391,
+      "lev": 0
+     },
+     {
+      "z": 5.886,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003943349",
+      "title": "The Recovery of Jerusalem. A narrative of exploration and di",
+      "year": 1871,
+      "off": 101488,
+      "lev": 1
+     },
+     {
+      "z": 5.808,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003834328",
+      "title": "Greater London ... Illustrated",
+      "year": 1882,
+      "off": 290197,
+      "lev": 1
+     },
+     {
+      "z": 5.792,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003483966",
+      "title": "Notes of proceedings and occurrences, during the British emb",
+      "year": 1824,
+      "off": 113150,
+      "lev": 1
+     },
+     {
+      "z": 5.771,
+      "F": 0.6032,
+      "src": "bl",
+      "id": "000510957",
+      "title": "A Cyclop\u00e6dia of Geography, descriptive and physical, forming",
+      "year": 1856,
+      "off": 427897,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 12635,
+    "max_z": 6.33,
+    "max_F": 0.5743,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.33,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "003734248",
+      "title": "The New World in 1859. Being the United States and Canada, i",
+      "year": 1859,
+      "off": 94919,
+      "lev": 0
+     },
+     {
+      "z": 6.308,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "000487152",
+      "title": "A General Gazetteer, in miniature ... The whole revised ... ",
+      "year": 1869,
+      "off": 453243,
+      "lev": 0
+     },
+     {
+      "z": 6.262,
+      "F": 0.55,
+      "src": "bl",
+      "id": "003617976",
+      "title": "Historical Notes. 1509-1714",
+      "year": 1856,
+      "off": 4649,
+      "lev": 3
+     },
+     {
+      "z": 6.133,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "000307734",
+      "title": "The Student's Manual of Modern Geography. Mathematical, phys",
+      "year": 1868,
+      "off": 56953,
+      "lev": 0
+     },
+     {
+      "z": 6.127,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "001493885",
+      "title": "Mine Own People [A novel.]",
+      "year": 1884,
+      "off": 165849,
+      "lev": 0
+     },
+     {
+      "z": 6.009,
+      "F": 0.5487,
+      "src": "bl",
+      "id": "000930640",
+      "title": "Works of Charles Dickens",
+      "year": 1877,
+      "off": 146783,
+      "lev": 1
+     },
+     {
+      "z": 5.99,
+      "F": 0.5446,
+      "src": "bl",
+      "id": "003617974",
+      "title": "The Ancient Exchequer of England, the Treasury, and origin o",
+      "year": 1848,
+      "off": 47654,
+      "lev": 0
+     },
+     {
+      "z": 5.975,
+      "F": 0.5221,
+      "src": "bl",
+      "id": "002819694",
+      "title": "Metallurgy. The art of extracting metals from their ores, an",
+      "year": 1861,
+      "off": 131731,
+      "lev": 1
+     },
+     {
+      "z": 5.965,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "002209106",
+      "title": "Fourth edition",
+      "year": 1864,
+      "off": 57790,
+      "lev": 0
+     },
+     {
+      "z": 5.94,
+      "F": 0.5398,
+      "src": "bl",
+      "id": "000093227",
+      "title": "Sweet Idolatry [A novel.]",
+      "year": 1875,
+      "off": 47772,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "W3": {
+   "threshold_z": 6.2,
+   "B1": {
+    "n_hits": 120960,
+    "max_z": 6.968,
+    "max_F": 0.6806,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.968,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "001258916",
+      "title": "Aurora Floyd. By the author of 'Lady Audley's Secret' [M. E.",
+      "year": 1864,
+      "off": 123336,
+      "lev": 2
+     },
+     {
+      "z": 6.738,
+      "F": 0.6806,
+      "src": "bl",
+      "id": "002155907",
+      "title": "Tabular Outlines of Universal History, from the creation of ",
+      "year": 1869,
+      "off": 15778,
+      "lev": 1
+     },
+     {
+      "z": 6.658,
+      "F": 0.6623,
+      "src": "bl",
+      "id": "003271522",
+      "title": "The Toast. An Heroick Poem, etc. MS. notes",
+      "year": 1747,
+      "off": 21680,
+      "lev": 3
+     },
+     {
+      "z": 6.493,
+      "F": 0.6364,
+      "src": "bl",
+      "id": "003426551",
+      "title": "The history of England, from the Revolution to the death of ",
+      "year": 1825,
+      "off": 580639,
+      "lev": 3
+     },
+     {
+      "z": 6.362,
+      "F": 0.6364,
+      "src": "bl",
+      "id": "001267871",
+      "title": "History of Hamilton County, Ohio, with illustrations and bio",
+      "year": 1881,
+      "off": 111002,
+      "lev": 3
+     },
+     {
+      "z": 6.354,
+      "F": 0.6234,
+      "src": "bl",
+      "id": "004000331",
+      "title": "The American Statesman: a political history ... With an appe",
+      "year": 1855,
+      "off": 304053,
+      "lev": 3
+     },
+     {
+      "z": 6.331,
+      "F": 0.6528,
+      "src": "bl",
+      "id": "001230485",
+      "title": "The Illustrated English and American Paris Guide. With a new",
+      "year": 1855,
+      "off": 6205,
+      "lev": 1
+     },
+     {
+      "z": 6.33,
+      "F": 0.6364,
+      "src": "bl",
+      "id": "002740334",
+      "title": "The Perambulation of Oxford, Blenheim, and Nuneham; to which",
+      "year": 1824,
+      "off": 61739,
+      "lev": 3
+     },
+     {
+      "z": 6.311,
+      "F": 0.6234,
+      "src": "bl",
+      "id": "001988615",
+      "title": "Knight's Cyclop\u00e6dia of London. 1851",
+      "year": 1851,
+      "off": 97338,
+      "lev": 3
+     },
+     {
+      "z": 6.292,
+      "F": 0.6234,
+      "src": "bl",
+      "id": "002509391",
+      "title": "Reports on the Geological Survey of the State of Missouri, 1",
+      "year": 1873,
+      "off": 110353,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 125885,
+    "max_z": 6.539,
+    "max_F": 0.625,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.539,
+      "F": 0.5872,
+      "src": "bl",
+      "id": "003316947",
+      "title": "The Complete Poetical Works of Sir Walter Scott",
+      "year": 1868,
+      "off": 174333,
+      "lev": 2
+     },
+     {
+      "z": 6.319,
+      "F": 0.566,
+      "src": "bl",
+      "id": "003855489",
+      "title": "Passages from the Diary of a Late Physician",
+      "year": 1884,
+      "off": 150796,
+      "lev": 2
+     },
+     {
+      "z": 6.195,
+      "F": 0.45,
+      "src": "bl",
+      "id": "001121475",
+      "title": "Ireland. Revised edition [With a map of Ireland.]",
+      "year": 1874,
+      "off": 341,
+      "lev": 3
+     },
+     {
+      "z": 6.108,
+      "F": 0.5953,
+      "src": "bl",
+      "id": "003545394",
+      "title": "Jorrocks' Jaunts and Jollities ... With ... illustrations by",
+      "year": 1869,
+      "off": 87921,
+      "lev": 1
+     },
+     {
+      "z": 6.082,
+      "F": 0.625,
+      "src": "bl",
+      "id": "000021092",
+      "title": "The History of England ... The second edition",
+      "year": 1805,
+      "off": 155113,
+      "lev": 0
+     },
+     {
+      "z": 6.077,
+      "F": 0.5574,
+      "src": "bl",
+      "id": "000510958",
+      "title": "A Cyclop\u00e6dia of Geography, descriptive and physical, forming",
+      "year": 1859,
+      "off": 291148,
+      "lev": 2
+     },
+     {
+      "z": 6.004,
+      "F": 0.4417,
+      "src": "bl",
+      "id": "001121475",
+      "title": "Ireland. Revised edition [With a map of Ireland.]",
+      "year": 1874,
+      "off": 843,
+      "lev": 3
+     },
+     {
+      "z": 6.0,
+      "F": 0.5,
+      "src": "bl",
+      "id": "001121475",
+      "title": "Ireland. Revised edition [With a map of Ireland.]",
+      "year": 1874,
+      "off": 708,
+      "lev": 0
+     },
+     {
+      "z": 5.984,
+      "F": 0.4426,
+      "src": "bl",
+      "id": "001121475",
+      "title": "Ireland. Revised edition [With a map of Ireland.]",
+      "year": 1874,
+      "off": 224,
+      "lev": 2
+     },
+     {
+      "z": 5.948,
+      "F": 0.566,
+      "src": "bl",
+      "id": "001971541",
+      "title": "Ancient Scottish Ballads, recovered from tradition. With not",
+      "year": 1827,
+      "off": 15968,
+      "lev": 2
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 12140,
+    "max_z": 6.2,
+    "max_F": 0.6604,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.2,
+      "F": 0.6604,
+      "src": "bl",
+      "id": "002454868",
+      "title": "General Bounce; or, the Lady and the Locusts",
+      "year": 1855,
+      "off": 98615,
+      "lev": 0
+     },
+     {
+      "z": 6.2,
+      "F": 0.6271,
+      "src": "bl",
+      "id": "000495898",
+      "title": "The Western Gazetteer; or, Emigrant's directory, containing ",
+      "year": 1820,
+      "off": 65238,
+      "lev": 1
+     },
+     {
+      "z": 6.148,
+      "F": 0.6271,
+      "src": "bl",
+      "id": "002753914",
+      "title": "Travels through the Southern Provinces of the Russian Empire",
+      "year": 1812,
+      "off": 12801,
+      "lev": 1
+     },
+     {
+      "z": 5.935,
+      "F": 0.6032,
+      "src": "bl",
+      "id": "002054765",
+      "title": "Observations on the social and political state of Denmark, a",
+      "year": 1852,
+      "off": 126324,
+      "lev": 3
+     },
+     {
+      "z": 5.914,
+      "F": 0.619,
+      "src": "bl",
+      "id": "000136011",
+      "title": "The History of Newark, New Jersey, being a narrative of its ",
+      "year": 1878,
+      "off": 46619,
+      "lev": 3
+     },
+     {
+      "z": 5.886,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "002511734",
+      "title": "The Expiring Continent: a narrative of travel in Senegambia ",
+      "year": 1881,
+      "off": 97372,
+      "lev": 1
+     },
+     {
+      "z": 5.771,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "000513328",
+      "title": "Buchanan's History of Scotland ... The second edition, revis",
+      "year": 1827,
+      "off": 352317,
+      "lev": 1
+     },
+     {
+      "z": 5.727,
+      "F": 0.6102,
+      "src": "bl",
+      "id": "003502962",
+      "title": "Told by twilight [A collection of tales.]",
+      "year": 1862,
+      "off": 10707,
+      "lev": 1
+     },
+     {
+      "z": 5.691,
+      "F": 0.5932,
+      "src": "bl",
+      "id": "001318287",
+      "title": "Historical Essays. Series 1-4",
+      "year": 1871,
+      "off": 174208,
+      "lev": 1
+     },
+     {
+      "z": 5.664,
+      "F": 0.5932,
+      "src": "bl",
+      "id": "003225132",
+      "title": "A Saunter in Belgium, in the summer of 1835, etc",
+      "year": 1836,
+      "off": 65982,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 12660,
+    "max_z": 5.96,
+    "max_F": 0.5644,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 5.96,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "001493885",
+      "title": "Mine Own People [A novel.]",
+      "year": 1884,
+      "off": 22802,
+      "lev": 0
+     },
+     {
+      "z": 5.958,
+      "F": 0.525,
+      "src": "bl",
+      "id": "000370972",
+      "title": "Four Months in Algeria: with a visit to Carthage ... With ma",
+      "year": 1858,
+      "off": 118371,
+      "lev": 3
+     },
+     {
+      "z": 5.948,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "002182365",
+      "title": "Lettice Lisle. By the author of 'Stone Edge' [Lady Verney] .",
+      "year": 1870,
+      "off": 31366,
+      "lev": 0
+     },
+     {
+      "z": 5.912,
+      "F": 0.5333,
+      "src": "bl",
+      "id": "002308367",
+      "title": "A Dictionary, geographical, statistical, and historical, of ",
+      "year": 1846,
+      "off": 1208693,
+      "lev": 3
+     },
+     {
+      "z": 5.837,
+      "F": 0.525,
+      "src": "bl",
+      "id": "003903581",
+      "title": "Across Central America",
+      "year": 1877,
+      "off": 97790,
+      "lev": 3
+     },
+     {
+      "z": 5.831,
+      "F": 0.5221,
+      "src": "bl",
+      "id": "003783421",
+      "title": "Vestiges of the Natural History of Creation [By Robert Chamb",
+      "year": 1847,
+      "off": 48847,
+      "lev": 1
+     },
+     {
+      "z": 5.808,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "000241263",
+      "title": "Comedies and Tragedies ... Never printed before, and now pub",
+      "year": 1679,
+      "off": 1070795,
+      "lev": 0
+     },
+     {
+      "z": 5.799,
+      "F": 0.531,
+      "src": "bl",
+      "id": "001553560",
+      "title": "Blythe House. By R. F. H [i.e. Rosa F. Hill.]",
+      "year": 1864,
+      "off": 62849,
+      "lev": 1
+     },
+     {
+      "z": 5.779,
+      "F": 0.531,
+      "src": "bl",
+      "id": "001453861",
+      "title": "The miscellaneous works of Oliver Goldsmith, M.B. To which i",
+      "year": 1843,
+      "off": 110426,
+      "lev": 1
+     },
+     {
+      "z": 5.771,
+      "F": 0.5545,
+      "src": "bl",
+      "id": "002383476",
+      "title": "Niccolo Marini or the mystery solved. A tale of Naples life",
+      "year": 1862,
+      "off": 33826,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "L": {
+   "threshold_z": 7.07,
+   "B1": {
+    "n_hits": 126430,
+    "max_z": 6.702,
+    "max_F": 0.697,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.702,
+      "F": 0.697,
+      "src": "bl",
+      "id": "000714258",
+      "title": "Travels in Various Countries of Europe, Asia and Africa. (pt",
+      "year": 1810,
+      "off": 170168,
+      "lev": 0
+     },
+     {
+      "z": 6.7,
+      "F": 0.697,
+      "src": "bl",
+      "id": "000557684",
+      "title": "The Works of Lord Byron. Complete in one volume. With notes ",
+      "year": 1837,
+      "off": 2784694,
+      "lev": 0
+     },
+     {
+      "z": 6.548,
+      "F": 0.6533,
+      "src": "bl",
+      "id": "002402332",
+      "title": "History of Sligo, county and town, from the earliest ages to",
+      "year": 1882,
+      "off": 358090,
+      "lev": 2
+     },
+     {
+      "z": 6.546,
+      "F": 0.6533,
+      "src": "bl",
+      "id": "002993606",
+      "title": "The History of Deal and its neighbourhood ... to the present",
+      "year": 1864,
+      "off": 443786,
+      "lev": 2
+     },
+     {
+      "z": 6.535,
+      "F": 0.6533,
+      "src": "bl",
+      "id": "001041524",
+      "title": "The Russians at Home and the Russians Abroad: sketches ... o",
+      "year": 1879,
+      "off": 151528,
+      "lev": 2
+     },
+     {
+      "z": 6.527,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "003455146",
+      "title": "A Year in Spain. By a young American [A. Slidell Mackenzie.]",
+      "year": 1836,
+      "off": 133080,
+      "lev": 3
+     },
+     {
+      "z": 6.521,
+      "F": 0.6533,
+      "src": "bl",
+      "id": "001894329",
+      "title": "The Maid of Warsaw, or the Tyrant Czar: a tale of the last P",
+      "year": 1854,
+      "off": 81270,
+      "lev": 2
+     },
+     {
+      "z": 6.478,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "001057991",
+      "title": "The Witty and Humorous Side of the English Poets. With a var",
+      "year": 1879,
+      "off": 197219,
+      "lev": 3
+     },
+     {
+      "z": 6.468,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "002505168",
+      "title": "Minnie's Love. By the author of 'A Trap to catch a Sunbeam' ",
+      "year": 1860,
+      "off": 129609,
+      "lev": 3
+     },
+     {
+      "z": 6.466,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "001721404",
+      "title": "Passages from the life of Agnes Home [A novel.]",
+      "year": 1860,
+      "off": 9120,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 127025,
+    "max_z": 6.405,
+    "max_F": 0.6534,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.405,
+      "F": 0.614,
+      "src": "bl",
+      "id": "002957112",
+      "title": "The Works of Alexander Pope, with notes and illustrations by",
+      "year": 1824,
+      "off": 515390,
+      "lev": 1
+     },
+     {
+      "z": 6.404,
+      "F": 0.5875,
+      "src": "bl",
+      "id": "000875611",
+      "title": "The Mythology and Rites of the British Druids, ascertained b",
+      "year": 1809,
+      "off": 359472,
+      "lev": 3
+     },
+     {
+      "z": 6.312,
+      "F": 0.6093,
+      "src": "bl",
+      "id": "003575063",
+      "title": "Tales of Highwaymen; or, Life on the Road [Supplement to no.",
+      "year": 1866,
+      "off": 1635956,
+      "lev": 1
+     },
+     {
+      "z": 6.246,
+      "F": 0.5872,
+      "src": "bl",
+      "id": "002311882",
+      "title": "History of the Burgh of Dumfries, with notices of Nithsdale,",
+      "year": 1873,
+      "off": 220853,
+      "lev": 2
+     },
+     {
+      "z": 6.239,
+      "F": 0.6047,
+      "src": "bl",
+      "id": "001185253",
+      "title": "The Sepoy's Daughter: a true tale of the Indian War. By an E",
+      "year": 1866,
+      "off": 2942512,
+      "lev": 1
+     },
+     {
+      "z": 6.205,
+      "F": 0.6477,
+      "src": "bl",
+      "id": "000811461",
+      "title": "Index ... By H. C. Hamilton",
+      "year": 1850,
+      "off": 650258,
+      "lev": 0
+     },
+     {
+      "z": 6.186,
+      "F": 0.5787,
+      "src": "bl",
+      "id": "001244610",
+      "title": "Travels on the Continent of Europe, in England, Ireland, Sco",
+      "year": 1838,
+      "off": 441185,
+      "lev": 2
+     },
+     {
+      "z": 6.159,
+      "F": 0.6534,
+      "src": "bl",
+      "id": "002309603",
+      "title": "History of Marshall county, Indiana, 1836 to 1880, etc",
+      "year": 1881,
+      "off": 265580,
+      "lev": 0
+     },
+     {
+      "z": 6.147,
+      "F": 0.5792,
+      "src": "bl",
+      "id": "002311311",
+      "title": "The Ulster Civil War of 1641 and its consequences; with the ",
+      "year": 1879,
+      "off": 25119,
+      "lev": 3
+     },
+     {
+      "z": 6.09,
+      "F": 0.6364,
+      "src": "bl",
+      "id": "004156731",
+      "title": "A Topographical Dictionary of the Dominion of Wales ... Bein",
+      "year": 1811,
+      "off": 976702,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 12690,
+    "max_z": 6.827,
+    "max_F": 0.6792,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.827,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "000553890",
+      "title": "Eug\u00e9nie. By the author of 'Miss Molly' (B. M. Butt)",
+      "year": 1877,
+      "off": 230699,
+      "lev": 3
+     },
+     {
+      "z": 6.474,
+      "F": 0.6792,
+      "src": "bl",
+      "id": "000892116",
+      "title": "The Life and Strange Surprizing Adventures of Robinson Cruso",
+      "year": 1719,
+      "off": 219578,
+      "lev": 0
+     },
+     {
+      "z": 6.381,
+      "F": 0.6441,
+      "src": "bl",
+      "id": "000021099",
+      "title": "The Political State of the British Empire; containing a gene",
+      "year": 1818,
+      "off": 621910,
+      "lev": 1
+     },
+     {
+      "z": 6.263,
+      "F": 0.6349,
+      "src": "bl",
+      "id": "003375334",
+      "title": "Posthumous Poems",
+      "year": 1875,
+      "off": 49014,
+      "lev": 3
+     },
+     {
+      "z": 6.183,
+      "F": 0.6604,
+      "src": "bl",
+      "id": "002308367",
+      "title": "A Dictionary, geographical, statistical, and historical, of ",
+      "year": 1846,
+      "off": 1069158,
+      "lev": 0
+     },
+     {
+      "z": 6.099,
+      "F": 0.6604,
+      "src": "bl",
+      "id": "003269707",
+      "title": "History of Western Maryland. ... Including biographical sket",
+      "year": 1882,
+      "off": 1397737,
+      "lev": 0
+     },
+     {
+      "z": 6.078,
+      "F": 0.6349,
+      "src": "bl",
+      "id": "000441735",
+      "title": "The Boy Detective; or, the Crimes of London. A romance of mo",
+      "year": 1865,
+      "off": 1366338,
+      "lev": 3
+     },
+     {
+      "z": 6.042,
+      "F": 0.6271,
+      "src": "bl",
+      "id": "003984714",
+      "title": "A History of Domestic Manners and Sentiments in England duri",
+      "year": 1862,
+      "off": 97887,
+      "lev": 1
+     },
+     {
+      "z": 6.039,
+      "F": 0.6271,
+      "src": "bl",
+      "id": "002109880",
+      "title": "Bradshaw's Companion to the Continent; a descriptive handboo",
+      "year": 1851,
+      "off": 273842,
+      "lev": 1
+     },
+     {
+      "z": 6.029,
+      "F": 0.6271,
+      "src": "bl",
+      "id": "003467591",
+      "title": "Travels and Researches in Crete [With coloured illustrations",
+      "year": 1865,
+      "off": 885002,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 12740,
+    "max_z": 7.07,
+    "max_F": 0.6238,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 7.07,
+      "F": 0.6238,
+      "src": "bl",
+      "id": "001712039",
+      "title": "My Holiday: where shall I spend it? A birds-eye view of ... ",
+      "year": 1878,
+      "off": 114,
+      "lev": 0
+     },
+     {
+      "z": 6.545,
+      "F": 0.5664,
+      "src": "bl",
+      "id": "000858020",
+      "title": "Manual of Geology: treating of the principles of the science",
+      "year": 1864,
+      "off": 1117003,
+      "lev": 1
+     },
+     {
+      "z": 6.374,
+      "F": 0.5941,
+      "src": "bl",
+      "id": "002378387",
+      "title": "A Journey across South America, from the Pacific Ocean to th",
+      "year": 1875,
+      "off": 728034,
+      "lev": 0
+     },
+     {
+      "z": 6.36,
+      "F": 0.5546,
+      "src": "bl",
+      "id": "002644612",
+      "title": "Letters written home in the years 1864-5 describing residenc",
+      "year": 1880,
+      "off": 175220,
+      "lev": 2
+     },
+     {
+      "z": 6.311,
+      "F": 0.5583,
+      "src": "bl",
+      "id": "000931211",
+      "title": "Bleak House",
+      "year": 1852,
+      "off": 757676,
+      "lev": 3
+     },
+     {
+      "z": 6.296,
+      "F": 0.5941,
+      "src": "bl",
+      "id": "000867566",
+      "title": "The Four Gardens. A solemn imagery, in seven parts [A poem.]",
+      "year": 1876,
+      "off": 148505,
+      "lev": 0
+     },
+     {
+      "z": 6.269,
+      "F": 0.5842,
+      "src": "bl",
+      "id": "000272707",
+      "title": "Winter and Spring on the Shores of the Mediterranean ... Fou",
+      "year": 1875,
+      "off": 309872,
+      "lev": 0
+     },
+     {
+      "z": 6.259,
+      "F": 0.5664,
+      "src": "bl",
+      "id": "000719876",
+      "title": "History of Steuben County, New York, with illustrations and ",
+      "year": 1879,
+      "off": 1684561,
+      "lev": 1
+     },
+     {
+      "z": 6.255,
+      "F": 0.5575,
+      "src": "bl",
+      "id": "003628011",
+      "title": "Walden; or Life in the Woods",
+      "year": 1854,
+      "off": 38116,
+      "lev": 1
+     },
+     {
+      "z": 6.208,
+      "F": 0.55,
+      "src": "bl",
+      "id": "010878173",
+      "title": "The Hand-Book of British India : A Guide to The Stranger, th",
+      "year": 1854,
+      "off": 78219,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   }
+  }
+ },
+ "power": {
+  "B1scan": {
+   "n": 1223,
+   "located": 0.9983646770237122,
+   "power": 0.9435813573180704,
+   "by_reset": {
+    "0.01": [
+     293,
+     0.9726962457337884
+    ],
+    "0.1": [
+     308,
+     0.9675324675324676
+    ],
+    "0.3": [
+     302,
+     0.9668874172185431
+    ],
+    "0.65": [
+     320,
+     0.871875
+    ]
+   },
+   "median_F": 0.865
+  },
+  "B3scan": {
+   "n": 1270,
+   "located": 0.9976377952755906,
+   "power": 0.9700787401574803,
+   "by_reset": {
+    "0.01": [
+     330,
+     0.990909090909091
+    ],
+    "0.1": [
+     322,
+     0.9906832298136646
+    ],
+    "0.3": [
+     321,
+     0.9844236760124611
+    ],
+    "0.65": [
+     297,
+     0.9090909090909091
+    ]
+   },
+   "median_F": 0.92565
+  }
+ }
+}
