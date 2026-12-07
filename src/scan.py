@@ -24,6 +24,7 @@ def shuffled(name, seed):
 CIPH = {"B1": B["B1"], "B3": B["B3"], "B1shuf": shuffled("B1", 101), "B3shuf": shuffled("B3", 103)}
 PROSE = open(ROOT / "data" / "plant_prose.txt").read()
 PG_KEEP = None
+SEEN = set()
 
 def strip_pg(t):
     a = t.find("*** START"); b = t.find("*** END")
@@ -39,8 +40,11 @@ def iter_books(source, path):
         PG_KEEP = PG_KEEP or json.load(open(ROOT / "data" / "pg_keep.json"))
         for batch in pf.iter_batches(batch_size=64, columns=["id", "text"]):
             for i, t in zip(batch.column("id").to_pylist(), batch.column("text").to_pylist()):
-                sid = str(i)
-                if sid not in PG_KEEP: continue
+                sid = str(i).split("-")[0]
+                if sid not in PG_KEEP or sid in SEEN: continue
+                SEEN.add(sid)
+                if t.startswith('"') and "\\n" in t[:2000]:
+                    t = t.strip('"').replace("\\r", "").replace("\\n", "\n")
                 yield {"src": "pg", "id": sid, "title": PG_KEEP[sid], "year": None}, strip_pg(t)
     elif source == "loc":
         for batch in pf.iter_batches(batch_size=32, columns=["lccn", "title", "year", "text"]):
