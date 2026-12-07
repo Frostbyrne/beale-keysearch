@@ -33,13 +33,14 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
    books (46%). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
    something else: either a forward scan through a *different* text, or no key consultation at all.
    This test needs no plaintext model, so it can also search for that text: see the fingerprint search below.
-4. **Key-text search: no key text found** in 23,469 distinct Project Gutenberg texts (1.69 billion words; every start
-   offset; 4 numbering conventions; drift-tolerant decoding). Every hit flagged by the pre-registered rule, or by
-   a more sensitive secondary rule, failed the held-out confirmation test. On the same corpus the pipeline recovers
-   **85–91%** of planted B1-like keys and **59–74%** of planted B3-like keys (pre-registered rule / secondary rule).
-   Recovery is 100% when the encoder made no miscounts, and it falls as miscounts accumulate (figure below).
-   The Library of Congress (42,398 books dated ≤1885), British Library and Virginia newspaper scans are
-   in progress; this page is updated as they finish.
+4. **Key-text search: no key text found** in **65,865 distinct texts and 4.6 billion words** available before 1885:
+   23,469 Project Gutenberg texts (1.69 billion words) and 42,396 Library of Congress books dated ≤1885 (2.91 billion
+   words of OCR). Every start offset was scored, under 4 numbering conventions, with drift-tolerant decoding. Every
+   non-degenerate hit flagged by the pre-registered rule, or by a more sensitive secondary rule, failed the blind
+   held-out test. On these same corpora the pipeline recovers **85–93%** of planted B1-like keys and **59–74%** of
+   planted B3-like keys: 100% when the encoder made no miscounts, falling as miscounts accumulate (Figure 2).
+   British Library and Virginia newspaper scans, and the forward-scan fingerprint search, are running; this page
+   is updated as they finish.
 
 ## Why another Beale study
 

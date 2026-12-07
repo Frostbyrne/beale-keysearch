@@ -28,11 +28,13 @@
    "B1shuf": {
     "n_hits": 11610,
     "max_zR": 10.149782693786783,
+    "max_zR_nondegenerate": 10.149782693786783,
     "n_books": 2322
    },
    "B3shuf": {
     "n_hits": 11770,
     "max_zR": 11.745711736583749,
+    "max_zR_nondegenerate": 11.745711736583749,
     "n_books": 2354
    },
    "B1": {
@@ -40,6 +42,10 @@
     "n_books": 23100,
     "threshold_zR": 11.745711736583749,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 11.745711736583749,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 10.29,
@@ -346,7 +352,7 @@
     "stage1_real_vs_shuf": {
      "n": 2322,
      "mean_real": 4.307634797588286,
-     "mean_shuf": 4.306550387596899,
+     "mean_shuf": 4.3065503875969,
      "p_greater": 0.4845514436567517
     }
    },
@@ -355,6 +361,10 @@
     "n_books": 23398,
     "threshold_zR": 11.745711736583749,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 11.745711736583749,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 9.79,
@@ -660,7 +670,7 @@
     "candidates": [],
     "stage1_real_vs_shuf": {
      "n": 2354,
-     "mean_real": 4.263489379779099,
+     "mean_real": 4.2634893797791,
      "mean_shuf": 4.272531860662702,
      "p_greater": 0.6540890985097962
     }
@@ -670,11 +680,13 @@
    "B1shuf": {
     "n_hits": 11615,
     "max_zR": 8.452851101664796,
+    "max_zR_nondegenerate": 8.452851101664796,
     "n_books": 2323
    },
    "B3shuf": {
     "n_hits": 11770,
     "max_zR": 14.295954853200879,
+    "max_zR_nondegenerate": 14.295954853200879,
     "n_books": 2354
    },
    "B1": {
@@ -682,6 +694,10 @@
     "n_books": 23106,
     "threshold_zR": 14.295954853200879,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 14.295954853200879,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 14.62,
@@ -988,7 +1004,7 @@
     "stage1_real_vs_shuf": {
      "n": 2323,
      "mean_real": 4.31668230736117,
-     "mean_shuf": 4.306566508824796,
+     "mean_shuf": 4.306566508824795,
      "p_greater": 0.18480706545465725
     }
    },
@@ -997,6 +1013,10 @@
     "n_books": 23398,
     "threshold_zR": 14.295954853200879,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 14.295954853200879,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 12.73,
@@ -1312,11 +1332,13 @@
    "B1shuf": {
     "n_hits": 11530,
     "max_zR": 6.361838797390772,
+    "max_zR_nondegenerate": 6.361838797390772,
     "n_books": 2306
    },
    "B3shuf": {
     "n_hits": 11675,
     "max_zR": 7.174541007403601,
+    "max_zR_nondegenerate": 7.174541007403601,
     "n_books": 2335
    },
    "B1": {
@@ -1324,6 +1346,10 @@
     "n_books": 22984,
     "threshold_zR": 7.174541007403601,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 7.174541007403601,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 6.95,
@@ -1630,7 +1656,7 @@
     "stage1_real_vs_shuf": {
      "n": 2298,
      "mean_real": 4.390708442123586,
-     "mean_shuf": 4.379860748476935,
+     "mean_shuf": 4.379860748476936,
      "p_greater": 0.15287864265777473
     }
    },
@@ -1639,6 +1665,10 @@
     "n_books": 23282,
     "threshold_zR": 7.174541007403601,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 7.174541007403601,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 9.25,
@@ -1945,7 +1975,7 @@
     "stage1_real_vs_shuf": {
      "n": 2332,
      "mean_real": 4.31654974271012,
-     "mean_shuf": 4.328498713550601,
+     "mean_shuf": 4.3284987135506,
      "p_greater": 0.6726111587800013
     }
    }
@@ -1954,11 +1984,13 @@
    "B1shuf": {
     "n_hits": 11785,
     "max_zR": 4.912811369552873,
+    "max_zR_nondegenerate": 4.912811369552873,
     "n_books": 2357
    },
    "B3shuf": {
     "n_hits": 11800,
     "max_zR": 5.070112604487016,
+    "max_zR_nondegenerate": 5.070112604487016,
     "n_books": 2360
    },
    "B1": {
@@ -1966,6 +1998,47 @@
     "n_books": 23440,
     "threshold_zR": 5.070112604487016,
     "n_candidates": 3,
+    "n_candidates_nondegenerate": 3,
+    "threshold_zR_secondary": 5.070112604487016,
+    "n_candidates_secondary": 3,
+    "candidates_secondary": [
+     {
+      "zR": 5.54,
+      "R": -0.925,
+      "z1": 4.523,
+      "src": "pg",
+      "id": "18539",
+      "title": "Nature Mysticism",
+      "year": null,
+      "off": 212332,
+      "nchg": 23,
+      "decode": "hrservffvariunnetfbesnatiaierticodsoervhwsonfoneknscdrfetion"
+     },
+     {
+      "zR": 5.43,
+      "R": -0.95,
+      "z1": 4.705,
+      "src": "pg",
+      "id": "30130",
+      "title": "Due South; or, Cuba Past and Present",
+      "year": null,
+      "off": 416869,
+      "nchg": 25,
+      "decode": "ggcartcereorainttoesseateerassdirosrgtelecweaktwtthasscttels"
+     },
+     {
+      "zR": 5.23,
+      "R": -0.954,
+      "z1": 4.086,
+      "src": "pg",
+      "id": "7891",
+      "title": "The Dead Alive",
+      "year": null,
+      "off": 85327,
+      "nchg": 27,
+      "decode": "nvomindeoddshrhereofkagaessnetoseskyiretruelaserewtheidarete"
+     }
+    ],
     "top": [
      {
       "zR": 6.4,
@@ -2309,7 +2382,7 @@
     "stage1_real_vs_shuf": {
      "n": 2357,
      "mean_real": 4.615878235044548,
-     "mean_shuf": 4.608693254136614,
+     "mean_shuf": 4.608693254136615,
      "p_greater": 0.2302824822532224
     }
    },
@@ -2318,6 +2391,10 @@
     "n_books": 23464,
     "threshold_zR": 5.070112604487016,
     "n_candidates": 0,
+    "n_candidates_nondegenerate": 0,
+    "threshold_zR_secondary": 5.070112604487016,
+    "n_candidates_secondary": 0,
+    "candidates_secondary": [],
     "top": [
      {
       "zR": 10.26,
@@ -2635,6 +2712,7 @@
    "n": 1161,
    "located": 0.9862187769164513,
    "power_prereg_rule": 0.8492678725236865,
+   "power_secondary_rule": 0.8492678725236865,
    "by_miscount_steps": {
     "0": [
      165,
@@ -2673,6 +2751,7 @@
    "n": 1179,
    "located": 0.9245122985581001,
    "power_prereg_rule": 0.5920271416454622,
+   "power_secondary_rule": 0.5920271416454622,
    "by_miscount_steps": {
     "0": [
      165,
