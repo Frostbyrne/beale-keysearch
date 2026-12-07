@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this search, its data or its results, please cite it as below."
+title: "beale-keysearch: an exhaustive, calibrated key-text search and Declaration-coupling test for the Beale ciphers B1 and B3"
+authors:
+  - name: "Frostbyrne"
+repository-code: "https://github.com/Frostbyrne/beale-keysearch"
+url: "https://frostbyrne.github.io/beale-keysearch/"
+license: MIT
+keywords: [Beale ciphers, book cipher, cryptanalysis, historical cryptography, hoax, Declaration of Independence]

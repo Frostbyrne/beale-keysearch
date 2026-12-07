@@ -79,5 +79,56 @@ def main(null_texts):
         print("   texts:", {k: (round(v, 8) if isinstance(v, float) else v) for k, v in res[name]["null_texts"].items() if k != "run_hist"})
     json.dump(res, open(ROOT / "results" / "doi_coupling.json", "w"), indent=1)
 
+
+def extended(null_texts):
+    """Run-localisation, masked test, numbering comparison and tail extrapolation for B1."""
+    import math
+    D = json.load(open(ROOT / "data" / "doi_numberings.json"))
+    cip = np.array(C["B1"])
+    out = {}
+    # numbering comparison
+    for k, w in D.items():
+        key = np.array([ord(x[0].lower()) - 97 for x in w], dtype=np.int16)
+        L = decode_windows(key, np.where(cip <= len(key), cip, 10**6), np.array([0]))
+        r, i, q = stats_batch(L)
+        out.setdefault("numberings", {})[k] = dict(run=int(r[0]), inc=int(i[0]))
+    obs = decode_windows(doi, np.where(cip <= len(doi), cip, 10**6), np.array([0]))[0]
+    d = obs[1:] - obs[:-1]; v = (obs[1:] < 26) & (obs[:-1] < 26)
+    step = ((d == 0) | (d == 1)) & v
+    runs = []; i = 0
+    while i < len(step):
+        if step[i]:
+            j = i
+            while j < len(step) and step[j]: j += 1
+            if j - i + 1 >= 6: runs.append([int(i), int(j)])
+            i = j
+        else: i += 1
+    mask = np.ones(len(obs) - 1, bool)
+    for a, b in runs: mask[a:b] = False
+    s = "".join(chr(97 + x) if x < 26 else "#" for x in obs)
+    out["runs_ge6"] = [dict(start=a, end=b, letters=s[a:b + 1], numbers=cip[a:b + 1].tolist()) for a, b in runs]
+    cb = np.where(cip <= len(doi), cip, 10**7)
+    nm, rr = [], []
+    for p in null_texts:
+        key = text_key(p)
+        for s0 in range(0, max(0, len(key) - 1400), 60000):
+            offs = np.arange(s0, min(s0 + 60000, len(key) - 1400), 3)
+            if len(offs) == 0: continue
+            L = decode_windows(key, cb, offs)
+            dd = L[:, 1:] - L[:, :-1]; vv = (L[:, 1:] < 26) & (L[:, :-1] < 26)
+            nm.append((((dd == 1) & vv)[:, mask]).sum(1)); rr.append(stats_batch(L)[0])
+    nm = np.concatenate(nm); rr = np.concatenate(rr)
+    o = int((((d == 1) & v)[mask]).sum())
+    out["masked_inc"] = dict(obs=o, N=len(nm), null_mean=float(nm.mean()), null_sd=float(nm.std()),
+                             z=float((o - nm.mean()) / nm.std()), p=(1 + int((nm >= o).sum())) / (1 + len(nm)))
+    ks = np.arange(6, int(rr.max()) + 1)
+    sv = np.array([(rr >= k).mean() for k in ks]); ok = sv * len(rr) >= 5
+    b, a = np.polyfit(ks[ok], np.log(sv[ok]), 1)
+    out["run_tail"] = dict(N=len(rr), max_null_run=int(rr.max()), survival={int(k): float(x) for k, x in zip(ks, sv)},
+                           loglinear_slope=float(b), extrapolated_P_run_ge_17=float(math.exp(a + b * 17)))
+    json.dump(out, open(ROOT / "results" / "doi_coupling_b1_extended.json", "w"), indent=1)
+    print(json.dumps({k: v for k, v in out.items() if k != "run_tail"}, indent=1)); print(out["run_tail"])
+
 if __name__ == "__main__":
-    main(sys.argv[1:])
+    if sys.argv[1] == "--extended": extended(sys.argv[2:])
+    else: main(sys.argv[1:])
