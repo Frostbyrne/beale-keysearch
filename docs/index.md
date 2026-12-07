@@ -115,7 +115,7 @@ Addendum A](https://github.com/Frostbyrne/beale-keysearch/blob/main/PREREG.md)).
 | corpus | texts | max F, real B1 / B3 | planted scanning sources recovered (B1-like / B3-like) | candidates |
 |---|---|---|---|---|
 | Project Gutenberg | 25,800 | 0.697 / 0.705 | 91% / 95% (all reset rates, with miscounts) | 1, rejected (see below) |
-| Library of Congress ≤1885 | 42,396 | FP_LOC | FP_LOC_POWER | FP_LOC_CAND |
+| Library of Congress ≤1885 | 42,396 | 0.697 / 0.682 | 92.5% / 96.4% | 0 |
 
 The one formal candidate, B3 against Vail's *The American Electro-Magnetic Telegraph* (1845), sits in a run of
 repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as well, so the real steps' excess is only 0.09;
