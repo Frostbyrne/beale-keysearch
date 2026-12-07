@@ -23,7 +23,13 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
 2. **B3 shows no link to the Declaration** (alphabetic-increment z = −1.4 against the same wrong-key null; the best
    of 183 shifted or renumbered Declaration variants is z = 2.1, about what the maximum of that many trials should give).
    So B3 is the cipher for which a key-text search actually means something.
-3. **Key-text search: SEARCH_RESULT_PLACEHOLDER**
+3. **Key-text search: no key text found** in 23,469 distinct Project Gutenberg texts (1.69 billion words; every start
+   offset; 4 numbering conventions; drift-tolerant decoding). Every hit flagged by the pre-registered rule, or by
+   a more sensitive secondary rule, failed the held-out confirmation test. On the same corpus the pipeline recovers
+   **85–91%** of planted B1-like keys and **59–74%** of planted B3-like keys (pre-registered rule / secondary rule).
+   Recovery is 100% when the encoder made no miscounts, and it falls as miscounts accumulate (figure below).
+   The Library of Congress (42,398 books dated ≤1885), British Library and Virginia newspaper scans are
+   in progress; this page is updated as they finish.
 
 ## Why another Beale study
 
@@ -56,7 +62,37 @@ word splits and merges, so a rigid decoder can miss the right key even when it i
   (stage-1 z = 6.7 with the drifting hyphen-joined count, 16.5 hyphen-split). After refinement it reads
   `ihavedepositedinthecountfofbedford…` and passes the held-out test at z = 12.2.
 
-POWER_PLACEHOLDER
+## Results in detail
+
+![B1 run tail](fig/b1_run_tail.png)
+
+*Figure 1. B1's numbers decoded with 1.46 million wrong keys (windows of 24 nineteenth-century books, same number
+sequence). Longest run seen: 13. Observed with the pamphlet's Declaration: 17. The three B1 runs are at cipher
+positions 43–52 (`aaabbcdeff`), 83–93 (`abbbccccdde`) and 187–203 (`abcdefghiijklmmno`). Under the true word count
+the same numbers give `iaabwotltf`, `aabbceactdi` and `obfdetahtipklmmnh`; the runs need the pamphlet's miscounted numbering.*
+
+| statistic (B1 decoded with pamphlet DOI) | observed | wrong-key null (N = 1.46M) | p |
+|---|---|---|---|
+| longest Gillogly-type run | 17 | max 13; fitted P(≥17) = 1.4×10⁻¹⁰ | < 7×10⁻⁷ (empirical) |
+| alphabetic increments (next = prev + 1) | 46 | 19.2 ± 4.6 | z = 5.9 |
+| increments outside the three runs | 23 | 17.6 ± 4.4 | 0.13 |
+| B3: alphabetic increments | 16 | 23.7 ± 5.3 | 0.95 (no coupling) |
+| B2 (genuine, control): increments | 38 | 29.2 ± 6.6 | 0.11 |
+
+![Power](fig/power.png)
+
+*Figure 2. Planted-key recovery on real corpus texts (1,161 B1-like and 1,179 B3-like plants, Gutenberg), by number
+of cumulative miscounts in the simulated encoder.*
+
+**Controls.** Shuffled B1/B3 go through the identical pipeline on 1 text in 10. In no convention do real-cipher
+stage-1 maxima differ from shuffled-cipher maxima on the same texts (Mann–Whitney p between 0.15 and 0.84). One
+apparent difference turned out to be a data bug: duplicated license text in the source dataset. It was found,
+fixed, and is documented in the [lab log](https://github.com/Frostbyrne/beale-keysearch/blob/main/results/LOG.md).
+
+**Flagged hits.** Nine hits across Gutenberg reached absolute R ≥ −1.0. All were run through the held-out test,
+with the offset chosen on the first half of the cipher only and the second half scored blind. None passed
+(z between −2.1 and 4.6, against the threshold of 5). For reference, B2 with its true key gives z = 12.2 and a
+held-out LLR of −0.36.
 
 ## Limitations
 
