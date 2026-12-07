@@ -53,6 +53,31 @@ def iter_books(source, path):
                 y = d["year"][i]
                 if y is not None and y > YEAR_MAX: continue
                 yield {"src": "loc", "id": d["lccn"][i], "title": (d["title"][i] or "")[:80], "year": y}, d["text"][i] or ""
+    elif source == "bl":
+        cols = ["record_id", "date", "title", "text", "pg", "Language_1"]
+        cur, pages, meta = None, [], None
+        def flush():
+            if cur is None or not pages: return None
+            pages.sort()
+            return meta, "\n".join(t for _, t in pages)
+        for batch in pf.iter_batches(batch_size=2048, columns=cols):
+            d = batch.to_pydict()
+            for i in range(len(d["record_id"])):
+                rid = d["record_id"][i]
+                if rid != cur:
+                    out = flush()
+                    if out: yield out
+                    cur, pages = rid, []
+                    dt = str(d["date"][i] or "")[:4]
+                    y = int(dt) if dt.isdigit() else None
+                    ok = (d["Language_1"][i] == "English") and y is not None and 1600 <= y <= YEAR_MAX
+                    meta = {"src": "bl", "id": rid, "title": (d["title"][i] or "")[:80], "year": y} if ok else None
+                if meta is None: continue
+                try: pg = int(d["pg"][i])
+                except Exception: pg = 0
+                pages.append((pg, d["text"][i] or ""))
+        out = flush()
+        if out: yield out
     else:
         raise ValueError(source)
 

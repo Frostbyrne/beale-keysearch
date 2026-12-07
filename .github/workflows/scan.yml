@@ -26,6 +26,9 @@ jobs:
           if [ "${{ inputs.source }}" = "loc" ]; then
             f=$(printf "data/train_%05d.parquet" ${{ matrix.shard }})
             url="https://huggingface.co/datasets/storytracer/LoC-PD-Books/resolve/main/$f"
+          elif [ "${{ inputs.source }}" = "bl" ]; then
+            f=$(printf "data/train-%05d-of-00061.parquet" ${{ matrix.shard }})
+            url="https://huggingface.co/datasets/biglam/blbooks-parquet/resolve/main/$f"
           else
             f=$(sed -n "$(( ${{ matrix.shard }} + 1 ))p" data/pg_shards.txt)
             url="https://huggingface.co/datasets/manu/project_gutenberg/resolve/main/$f"
