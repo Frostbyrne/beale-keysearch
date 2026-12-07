@@ -9,7 +9,7 @@ Planted-key power tests run on a deterministic 1-in-PLANT_EVERY subset of books.
 usage: scan.py SOURCE PARQUET OUT_PREFIX [--max-books N] [--procs P]
 SOURCE: gutenberg | loc
 """
-import argparse, gzip, hashlib, json, os, sys, time, zlib
+import argparse, gzip, hashlib, json, os, re, sys, time, zlib
 import multiprocessing as mp
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,12 +24,20 @@ def shuffled(name, seed):
 CIPH = {"B1": B["B1"], "B3": B["B3"], "B1shuf": shuffled("B1", 101), "B3shuf": shuffled("B3", 103)}
 PROSE = open(ROOT / "data" / "plant_prose.txt").read()
 PG_KEEP = None
+IDS = None
 SEEN = set()
 
+START_RE = re.compile(r"\*{3} ?START OF (?:THE|THIS) PROJECT GUTENBERG[^\n]*\n", re.I)
+END_RE = re.compile(r"\*{3} ?END OF (?:THE|THIS) PROJECT GUTENBERG", re.I)
 def strip_pg(t):
-    a = t.find("*** START"); b = t.find("*** END")
-    if a >= 0:
-        t = t[t.find("\n", a) + 1:b if b > a else None]
+    """Keep the body between the main START/END markers. Never fall back to the license section."""
+    m = START_RE.search(t)
+    if m: t = t[m.end():]
+    e = END_RE.search(t)
+    if e: t = t[:e.start()]
+    else:
+        k = t.find("*** START: FULL LICENSE")
+        if k >= 0: t = t[:k]
     return t
 
 def iter_books(source, path):
@@ -96,6 +104,7 @@ def process(args):
     seed = zlib.crc32(meta["id"].encode())
     rng = np.random.default_rng(seed)
     rec = dict(meta); rec["res"] = {}; rec["plant"] = []
+    rec["h"] = hashlib.sha1(raw).hexdigest()[:16]
     hists = {}
     for conv in range(4):
         key = bl.tokenize(raw, conv)
@@ -142,13 +151,17 @@ def main():
     ap.add_argument("source"); ap.add_argument("parquet"); ap.add_argument("out")
     ap.add_argument("--max-books", type=int, default=0); ap.add_argument("--procs", type=int, default=os.cpu_count())
     ap.add_argument("--part", type=int, default=0); ap.add_argument("--nparts", type=int, default=1)
+    ap.add_argument("--ids", default="")
     a = ap.parse_args()
+    global IDS
+    IDS = set(json.load(open(a.ids))) if a.ids else None
     H = {}
     nb = 0; t0 = time.time()
     def gen():
         for i, x in enumerate(iter_books(a.source, a.parquet)):
             if a.max_books and i >= a.max_books: break
             if i % a.nparts != a.part: continue
+            if IDS is not None and x[0]["id"] not in IDS: continue
             yield x
     with gzip.open(a.out + ".jsonl.gz", "wt") as f, mp.Pool(a.procs) as pool:
         for rec, hists in pool.imap_unordered(process, gen(), chunksize=1):

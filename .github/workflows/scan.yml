@@ -8,6 +8,7 @@ on:
       tag: {description: "run tag", required: false, default: "run"}
       parts: {description: "JSON list of part indices", required: false, default: "[0]"}
       nparts: {description: "number of parts per shard", required: false, default: "1"}
+      extra: {description: "extra scan.py args", required: false, default: ""}
 jobs:
   scan:
     runs-on: ubuntu-latest
@@ -43,7 +44,7 @@ jobs:
       - name: scan
         run: |
           mkdir -p out
-          python src/scan.py ${{ inputs.source }} shard.parquet out/${{ inputs.source }}_${{ matrix.shard }}_p${{ matrix.part }} --max-books ${{ inputs.max_books }} --procs $(nproc) --part ${{ matrix.part }} --nparts ${{ inputs.nparts }}
+          python src/scan.py ${{ inputs.source }} shard.parquet out/${{ inputs.source }}_${{ matrix.shard }}_p${{ matrix.part }} --max-books ${{ inputs.max_books }} --procs $(nproc) --part ${{ matrix.part }} --nparts ${{ inputs.nparts }} ${{ inputs.extra }}
       - uses: actions/upload-artifact@v4
         with:
           name: ${{ inputs.tag }}-${{ inputs.source }}-${{ matrix.shard }}-p${{ matrix.part }}

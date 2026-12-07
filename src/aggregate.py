@@ -20,8 +20,9 @@ def main():
     plants = []; nbooks = collections.Counter(); ntok = collections.Counter(); seen = set()
     for r in load(paths):
         bk = (r["src"], r["id"])
-        if bk in seen: continue
-        seen.add(bk); nbooks[r["src"]] += 1; ntok[r["src"]] += r["ntok"][0]
+        ck = r.get("h") or tuple(r["ntok"])          # identical texts under different ids count once
+        if bk in seen or ck in seen: continue
+        seen.add(bk); seen.add(ck); nbooks[r["src"]] += 1; ntok[r["src"]] += r["ntok"][0]
         for k, v in r["res"].items():
             conv, c = k.split(":")
             nr = np.array(v["nullR"]); nr = nr[nr > -50]
