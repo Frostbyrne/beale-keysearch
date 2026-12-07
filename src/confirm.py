@@ -25,11 +25,24 @@ def heldout(key, cip, off):
     if len(delta): full[len(delta):] = delta[-1]          # carry the last fitted shift forward
     return llr(bl.decode_delta(key, cip[h:], off, full)), bl.decode_delta(key, cip, off, full)
 
+def strict(key, cip, near=None, window=None):
+    """Offset chosen by stage 1 + refinement on the FIRST half only; second half scored with frozen shifts."""
+    h = len(cip) // 2
+    n, hits, st = bl.score_tokens(key, cip[:h], K=5, cover=int(max(cip)))
+    best = max(hits, key=lambda x: bl.refine(key, cip[:h], x["off"])[0])
+    return heldout(key, cip, best["off"])[0], best["off"]
+
 def main():
     path, conv, cname, off = sys.argv[1], sys.argv[2], sys.argv[3], int(sys.argv[4])
-    nnull = int(sys.argv[5]) if len(sys.argv) > 5 else 200
+    nnull = int(sys.argv[5]) if len(sys.argv) > 5 and sys.argv[5].isdigit() else 200
     key = bl.tokenize(open(path, "rb").read(), bl.CONVS.index(conv))
     cip = bl.CIPHERS[cname]
+    if "--strict" in sys.argv:
+        obs, off2 = strict(key, cip)
+        rng = np.random.default_rng(0)
+        null = np.array([heldout(key, cip, int(rng.integers(0, len(key) - max(cip))))[0] for _ in range(nnull)])
+        print(f"STRICT held-out LLR {obs:.3f} at offset {off2}  null {null.mean():.3f}±{null.std():.3f}  z={(obs-null.mean())/null.std():.1f}")
+        return
     obs, dec = heldout(key, cip, off)
     rng = np.random.default_rng(0)
     null = np.array([heldout(key, cip, int(rng.integers(0, len(key) - max(cip))))[0] for _ in range(nnull)])

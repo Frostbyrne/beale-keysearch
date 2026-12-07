@@ -1,0 +1,10 @@
+== 62264 W1 B3
+STRICT held-out LLR -1.674 at offset 11608  null -2.753±0.236  z=4.6
+== 30130 L B1
+STRICT held-out LLR -2.696 at offset 295504  null -2.299±0.191  z=-2.1
+== 18539 L B1
+STRICT held-out LLR -2.606 at offset 120788  null -2.298±0.160  z=-1.9
+== 7891 L B1
+STRICT held-out LLR -2.220 at offset 29769  null -2.309±0.196  z=0.5
+== 39091 W3 B1
+STRICT held-out LLR -2.789 at offset 13315  null -2.620±0.201  z=-0.8

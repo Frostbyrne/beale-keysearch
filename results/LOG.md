@@ -17,3 +17,6 @@
 * **Letter-index convention (L).** Its null R baseline (≈ −1.35) sits much closer to the −1.0 floor than the word
   conventions' (≈ −1.8), so the frozen rule admits a few gibberish "candidates" in L. Every one was run through
   the held-out test and failed (z ≈ 0).
+* **Gutenberg flagged hits, strict held-out test** (`results/candidates_gutenberg_strict.txt`): pg30130, pg18539, pg7891 (L/B1) and
+  pg39091 (W3/B1) give z between −2.1 and 0.5. pg62264 (W1/B3) gives z = 4.6, below 5. Its decode is the degenerate `uaaaaaaaaaaaf…`
+  from a list-like region, and its absolute held-out LLR (−1.67) is far from the −0.36 that B2's true key gives. Not a decipherment.
