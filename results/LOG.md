@@ -20,3 +20,6 @@
 * **Gutenberg flagged hits, strict held-out test** (`results/candidates_gutenberg_strict.txt`): pg30130, pg18539, pg7891 (L/B1) and
   pg39091 (W3/B1) give z between −2.1 and 0.5. pg62264 (W1/B3) gives z = 4.6, below 5. Its decode is the degenerate `uaaaaaaaaaaaf…`
   from a list-like region, and its absolute held-out LLR (−1.67) is far from the −0.36 that B2's true key gives. Not a decipherment.
+* **Dictionary-degenerate hits (LoC).** 56 hits under the frozen rule were all A-sections of 19th-century dictionaries
+  (Johnson, Webster, "The readable dictionary"), decoding to `aaaa…` (entropy 0.3–0.9 bits). Rejected by the
+  pre-registered readability criterion, made objective in PREREG Addendum B (entropy ≥ 2.5 bits).

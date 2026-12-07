@@ -4,7 +4,12 @@ zR(hit) = (R - mean(nullR of the same book/convention/cipher)) / sd_global(conve
 where sd_global is the pooled SD of (nullR - book mean) over the corpus. Shuffled-cipher hits give the
 empirical family-wise threshold per convention; planted keys give power.
 usage: aggregate.py OUT_JSON SHARD_GLOB..."""
-import gzip, json, sys, glob, collections, numpy as np
+import gzip, json, sys, glob, collections, math, numpy as np
+HMIN = 2.5   # bits; unigram entropy floor of the stored 60-letter decode (English windows: min 3.17; names: 3.35)
+def ent(s):
+    s = [c for c in s if c.isalpha()]
+    if not s: return 0.0
+    n = len(s); c = collections.Counter(s); return -sum(v / n * math.log2(v / n) for v in c.values())
 
 def load(paths):
     for p in paths:
@@ -41,18 +46,22 @@ def main():
     summary = {"n_books": dict(nbooks), "n_tokens_W1": dict(ntok), "sd_null": {":".join(k): v for k, v in sd.items()}, "conventions": {}}
     for conv in ("W1", "W2", "W3", "L"):
         cs = {}
-        thr = -np.inf
+        thr = -np.inf; thr2 = -np.inf
         for c in ("B1shuf", "B3shuf"):
             k = (conv, c)
             if k in hits and hits[k]:
                 zs = [z(k, R, m) for R, m, *_ in hits[k]]
-                cs[c] = {"n_hits": len(zs), "max_zR": float(max(zs)), "n_books": len(maxz1[k])}
-                thr = max(thr, max(zs))
+                zs2 = [z(k, R, m) for R, m, z1, meta, dec in hits[k] if ent(dec) >= HMIN]
+                cs[c] = {"n_hits": len(zs), "max_zR": float(max(zs)), "max_zR_nondegenerate": float(max(zs2)) if zs2 else None,
+                         "n_books": len(maxz1[k])}
+                thr = max(thr, max(zs)); thr2 = max(thr2, max(zs2) if zs2 else -np.inf)
         for c in ("B1", "B3"):
             k = (conv, c)
             if k not in hits: continue
             scored = sorted(((z(k, R, m), R, z1, meta, dec) for R, m, z1, meta, dec in hits[k]), key=lambda t: -t[0])
             cands = [s for s in scored if s[0] > thr and s[1] >= -1.0]
+            cands_nd = [s for s in cands if ent(s[4]) >= HMIN]
+            cands2 = [s for s in scored if s[0] > thr2 and s[1] >= -1.0 and ent(s[4]) >= HMIN]
             # real vs shuffled stage-1 maxima on the same books
             ks = (conv, c + "shuf"); common = set(maxz1[k]) & set(maxz1.get(ks, {}))
             ksinfo = None
@@ -62,7 +71,9 @@ def main():
                 ksinfo = {"n": len(common), "mean_real": float(np.mean(a)), "mean_shuf": float(np.mean(b_)),
                           "p_greater": float(mannwhitneyu(a, b_, alternative="greater").pvalue)}
             cs[c] = {"n_hits": len(scored), "n_books": len(maxz1[k]), "threshold_zR": float(thr),
-                     "n_candidates": len(cands),
+                     "n_candidates": len(cands), "n_candidates_nondegenerate": len(cands_nd),
+                     "threshold_zR_secondary": float(thr2), "n_candidates_secondary": len(cands2),
+                     "candidates_secondary": [dict(zR=round(s[0], 2), R=round(s[1], 3), z1=s[2], **s[3], decode=s[4]) for s in cands2[:200]],
                      "top": [dict(zR=round(s[0], 2), R=round(s[1], 3), z1=s[2], **s[3], decode=s[4]) for s in scored[:25]],
                      "candidates": [dict(zR=round(s[0], 2), R=round(s[1], 3), z1=s[2], **s[3], decode=s[4]) for s in cands[:200]],
                      "stage1_real_vs_shuf": ksinfo}
@@ -75,12 +86,14 @@ def main():
         k = ("W1", "B1" if kind == "B1like" else "B3")
         thr = max(summary["conventions"]["W1"].get(x, {}).get("max_zR", -np.inf) for x in ("B1shuf", "B3shuf"))
         rec = [(p["hit"] and z(k, p["R"], m) > thr and p["R"] >= -1.0) for p, m, src in ps]
+        thr2 = max((summary["conventions"]["W1"].get(x, {}).get("max_zR_nondegenerate") or -np.inf) for x in ("B1shuf", "B3shuf"))
+        rec2 = [(p["hit"] and z(k, p["R"], m) > thr2 and p["R"] >= -1.0) for p, m, src in ps]
         loc = [p["hit"] for p, m, src in ps]
         bysteps = collections.defaultdict(list)
         for (p, m, src), ok in zip(ps, rec): bysteps[min(p["steps"], 5)].append(ok)
         bysrc = collections.defaultdict(list)
         for (p, m, src), ok in zip(ps, rec): bysrc[src].append(ok)
-        pw[kind] = {"n": len(ps), "located": float(np.mean(loc)), "power_prereg_rule": float(np.mean(rec)),
+        pw[kind] = {"n": len(ps), "located": float(np.mean(loc)), "power_prereg_rule": float(np.mean(rec)), "power_secondary_rule": float(np.mean(rec2)),
                     "by_miscount_steps": {str(s): [len(v), float(np.mean(v))] for s, v in sorted(bysteps.items())},
                     "by_source": {s: [len(v), float(np.mean(v))] for s, v in bysrc.items()},
                     "median_R": float(np.median([p["R"] for p, m, s in ps]))}

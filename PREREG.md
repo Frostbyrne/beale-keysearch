@@ -44,3 +44,11 @@ text shows a high F, whatever the plaintext is (gibberish included).
 * Candidate: per-book z of F_T exceeds the maximum over all shuffled-control hits in that convention, AND F ≥ 0.70.
 * Confirmation: choose the offset on steps from the first half of the cipher only, then compute F on the second half's steps; it
   must exceed the per-text null (200 random offsets) by ≥ 5σ.
+
+## Addendum B (2026-12-07, disclosed post hoc after the Gutenberg/LoC results): degeneracy filter
+Dictionaries and glossaries (e.g. the A-section of Johnson's or Webster's dictionary, where every word starts with "a") give
+decodes such as `aaaaaaaaaaaaaab…` that pass the zR and R criteria. The pre-registered final criterion ("readable
+English or names list") already rejects them. It is now made objective: the stored 60-letter decode must have a
+unigram entropy ≥ 2.5 bits. Random 60-letter English windows never fall below 3.17 bits (20,000 samples) and
+synthetic names lists never below 3.35, so the filter cannot remove a true decipherment. A *secondary rule* also
+recomputes the shuffled-control threshold from non-degenerate hits only; both rules and their power are reported.
