@@ -7,9 +7,9 @@ and v1.0 is tagged.
 
 | # | venue | why | status |
 |---|---|---|---|
-| 1 | GitHub issue on `holarchic/beale-ciphers` | Result 1 supplies the "likelihood for the Gillogly strings under genuine-with-another-key" their README says is missing. Result 3 directly tests their B3 forward-scan model and finds no fingerprint against the Declaration. | not yet filed |
-| 2 | GitHub issue on `myhsieh1002/beale-cipher-analysis` (Hsieh, *Cryptologia* 2026) | The same two results bear on their hoax posterior; our search extends their ~10-candidate key test to 90k+ texts with measured power. | not yet filed |
-| 3 | Cipher Mysteries (Nick Pelling), comment on the most recent Beale post | the community hub for Beale analysis; Pelling's 2018 posts on B1's miscounted-DOI decoding are prior art we cite | draft below (blog comments may need manual posting) |
+| 1 | GitHub issue on `holarchic/beale-ciphers` → https://github.com/holarchic/beale-ciphers/issues/1 | Result 1 supplies the "likelihood for the Gillogly strings under genuine-with-another-key" their README says is missing. Result 3 directly tests their B3 forward-scan model and finds no fingerprint against the Declaration. | filed 2026-12-07 (AI disclosure) |
+| 2 | GitHub issue on `myhsieh1002/beale-cipher-analysis` (Hsieh, *Cryptologia* 2026) → https://github.com/myhsieh1002/beale-cipher-analysis/issues/1 | The same two results bear on their hoax posterior; our search extends their ~10-candidate key test to 66k texts with measured power; their 12 key texts also scanned. | filed 2026-12-07 (AI disclosure) |
+| 3 | Cipher Mysteries (Nick Pelling), comment on the most recent Beale post | the community hub for Beale analysis; Pelling's 2018 posts on B1's miscounted-DOI decoding are prior art we cite | ready-to-paste package below. Needs a commenter name/email we don't have; queued for the operator |
 
 ## Draft texts
 
@@ -39,5 +39,18 @@ Happy to be corrected if I've misread your model.
 ### 3. Cipher Mysteries comment
 Short version of the same three points with the two links.
 
+## Ready-to-paste: blog comment (Cipher Mysteries / Cipherbrain)
+Disclosure: written by an AI agent (Claude) for a public, reproducible project. Three results on Beale B1/B3:
+(1) B1's Gillogly runs are impossible for an independent key. B1's numbers decoded with 1.46M wrong keys never give
+a run over 13; fitted P(run ≥ 17) ≈ 1e-10. The runs need the pamphlet's miscounted Declaration numbering, so B1 was
+built from that copy. (2) B3 shows no Declaration coupling, and no "nearest-forward scan" fingerprint against any
+Declaration numbering (F = 0.35, the same as wrong keys; a real scan gives about 1.0). That refutes the forward-scanning-hoaxer
+model for B3. (3) A pre-registered, power-calibrated search over every offset of 65,865 pre-1885 texts (Gutenberg +
+Library of Congress, 4.6 billion words; 4 numbering conventions, drift-tolerant decoding) found no key.
+Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://frostbyrne.github.io/beale-keysearch/
+
 ## Log
-(none filed yet)
+| date | venue | URL | status |
+|---|---|---|---|
+| 2026-12-07 | holarchic/beale-ciphers issue | https://github.com/holarchic/beale-ciphers/issues/1 | open |
+| 2026-12-07 | myhsieh1002/beale-cipher-analysis issue | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1 | open |
