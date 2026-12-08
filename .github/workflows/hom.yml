@@ -1,0 +1,28 @@
+name: homsolve
+on:
+  workflow_dispatch:
+    inputs:
+      chunks: {description: "JSON list of chunk indices", required: true, default: "[0,1,2,3,4,5]"}
+      nchunks: {description: "number of chunks", required: true, default: "6"}
+      restarts: {required: true, default: "8"}
+      iters: {required: true, default: "20000000"}
+jobs:
+  solve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        chunk: ${{ fromJSON(github.event.inputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: gcc -O3 -march=x86-64-v3 -o src/homsolve src/homsolve.c -lm
+      - name: solve
+        run: |
+          mkdir -p out
+          ls hom/*.txt | sort | awk -v c=${{ matrix.chunk }} -v n=${{ inputs.nchunks }} 'NR%n==c' > tasks.txt
+          cat tasks.txt
+          cat tasks.txt | xargs -P $(nproc) -I{} sh -c 'b=$(basename {} .txt); for s in 1 2; do ./src/homsolve data/ngram.bin {} ${{ inputs.restarts }} ${{ inputs.iters }} 0.5 $s data/ngram6.bin > out/${b}_s$s.out; done'
+      - uses: actions/upload-artifact@v4
+        with: {name: "hom-${{ matrix.chunk }}", path: out/}
