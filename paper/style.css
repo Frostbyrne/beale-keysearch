@@ -1,0 +1,4 @@
+body{font-family:"Times New Roman",serif;font-size:10.5pt;line-height:1.35;max-width:17cm;margin:auto}
+h1.title{font-size:15pt;text-align:center} .author,.date{text-align:center;font-size:9.5pt}
+h2{font-size:12pt;margin-top:1em} table{border-collapse:collapse;font-size:9pt;margin:.5em 0} td,th{border-bottom:1px solid #999;padding:2px 6px;text-align:left}
+code{font-size:9pt} @page{size:A4;margin:2cm}
