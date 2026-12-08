@@ -4,3 +4,4 @@ src/libengine.so
 __pycache__/
 *.parquet
 results/artifacts/
+release/
