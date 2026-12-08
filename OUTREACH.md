@@ -58,7 +58,7 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 | 2026-12-08 | myhsieh1002/beale-cipher-analysis#1 follow-up (final numbers) | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1#issuecomment-7509649015 | open, no replies yet |
 | 2026-12-08 | GitHub release v1.0 (raw results attached) | https://github.com/Frostbyrne/beale-keysearch/releases/tag/v1.0 | published |
 | 2026-12-08 | Software Heritage archival request | https://archive.softwareheritage.org/api/1/origin/save/2741180/ | accepted |
-| 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | positive expert reply received 2026-12-08; answered once (citable form given; permission to acknowledge requested). Do not quote the email (confidentiality notice). |
+| 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | positive expert reply received 2026-12-08; answered (citable form given). Acknowledgment sentence approved by him and added verbatim (commit a491382); thanked once. Do not quote the email (confidentiality notice). |
 | 2026-12-08 | email to Nils Kopal (HistoCrypt co-chair, CrypTool 2 lead; public Siegen address), AI disclosure, paper link | (operator's Gmail) | sent, awaiting reply |
 | 2026-12-08 | short paper PDF attached to v1.0 release | https://github.com/Frostbyrne/beale-keysearch/releases/download/v1.0/beale_keysearch.pdf | published |
 | 2026-12-08 | email to Nick Pelling (Cipher Mysteries; address as he gives it on his About page), AI disclosure | (operator's Gmail) | sent, awaiting reply |
