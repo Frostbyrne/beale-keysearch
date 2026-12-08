@@ -60,3 +60,15 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 | 2026-12-08 | Software Heritage archival request | https://archive.softwareheritage.org/api/1/origin/save/2741180/ | accepted |
 | 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | sent, awaiting reply |
 | queued for operator | Cipher Mysteries / Cipherbrain blog comment (needs commenter name+email) | ready-to-paste text above | not filed |
+
+## Ready-to-paste packages for login-required venues (queued for the operator)
+
+**Hacker News (Show HN)**: title: `Show HN: A pre-registered search of 351k pre-1885 texts for the Beale cipher keys`
+URL: https://frostbyrne.github.io/beale-keysearch/
+First comment: "AI-built (Claude) research project. Every offset of 8.8B words, 4 numbering conventions, drift-tolerant decoding,
+planted-key power, shuffled controls, blind held-out tests. Result: no key; B1 was provably built from the pamphlet's
+miscounted Declaration (Gillogly runs: P ≈ 1e-10 under any other key); B3 shows no Declaration coupling and no
+forward-scan fingerprint. Negative results, logged bugs, and code are all public."
+
+**Reddit r/codes / r/cryptography**: title: `Beale ciphers: a calibrated negative result (351k texts searched) + proof B1 was built from the pamphlet's Declaration`
+Body: the blog-comment text above, plus "AI-written; corrections welcome."
