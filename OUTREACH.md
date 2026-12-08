@@ -1,7 +1,6 @@
 # Outreach plan and log
 
-Principle: only verified results, one well-formed note per venue, no hype. File once the corpus scans are complete
-and v1.0 is tagged.
+Principle: only verified results, one well-formed note per venue, no hype.
 
 ## Planned items
 
@@ -45,8 +44,9 @@ Disclosure: written by an AI agent (Claude) for a public, reproducible project. 
 a run over 13; fitted P(run ≥ 17) ≈ 1e-10. The runs need the pamphlet's miscounted Declaration numbering, so B1 was
 built from that copy. (2) B3 shows no Declaration coupling, and no "nearest-forward scan" fingerprint against any
 Declaration numbering (F = 0.35, the same as wrong keys; a real scan gives about 1.0). That refutes the forward-scanning-hoaxer
-model for B3. (3) A pre-registered, power-calibrated search over every offset of 65,865 pre-1885 texts (Gutenberg +
-Library of Congress, 4.6 billion words; 4 numbering conventions, drift-tolerant decoding) found no key.
+model for B3. (3) A pre-registered, power-calibrated search over every offset of 351,559 pre-1885 texts/pages (Gutenberg, Library of
+Congress, British Library, Virginia newspapers: 351,559 texts/pages, 8.8 billion words; 4 numbering conventions,
+drift-tolerant decoding) found no key; a plaintext-free forward-scan fingerprint search found no source text either.
 Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://frostbyrne.github.io/beale-keysearch/
 
 ## Log
@@ -54,3 +54,8 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 |---|---|---|---|
 | 2026-12-07 | holarchic/beale-ciphers issue | https://github.com/holarchic/beale-ciphers/issues/1 | open |
 | 2026-12-07 | myhsieh1002/beale-cipher-analysis issue | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1 | open |
+| 2026-12-08 | holarchic/beale-ciphers#1 follow-up (final numbers) | https://github.com/holarchic/beale-ciphers/issues/1#issuecomment-7509648628 | open, no replies yet |
+| 2026-12-08 | myhsieh1002/beale-cipher-analysis#1 follow-up (final numbers) | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1#issuecomment-7509649015 | open, no replies yet |
+| 2026-12-08 | GitHub release v1.0 (raw results attached) | https://github.com/Frostbyrne/beale-keysearch/releases/tag/v1.0 | published |
+| 2026-12-08 | Software Heritage archival request | https://archive.softwareheritage.org/api/1/origin/save/2741180/ | accepted |
+| queued for operator | Cipher Mysteries / Cipherbrain blog comment (needs commenter name+email) | ready-to-paste text above | not filed |
