@@ -30,6 +30,10 @@ Write-up: **https://frostbyrne.github.io/beale-keysearch/**
 | Chronicling America, Virginia newspapers (pages ≤1885) | 257,973 pages (1.89 billion words) | done: no key |
 | **total** | **351,559 texts/pages, 8.8 billion words** | **no key; no forward-scan source** |
 
+4. **Key-free homophonic solving solves B2 (95% without the key) but not B1/B3-density ciphers.** On 20 synthetic
+   ciphers with known plaintext at B1/B3's homophone density, accuracy is 6–20%, and the objective prefers wrong solutions:
+   an information limit. B1/B3 are beyond key-free attack (`src/homsolve.c`).
+
 ## Acknowledgments
 
 The Declaration-coupling result for B1 and B3 was reproduced by M.-Y. Hsieh, running the project's code with a separate set of wrong keys (830,076 windows); the key-text search was not re-run.

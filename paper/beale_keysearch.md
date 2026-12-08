@@ -131,6 +131,15 @@ recovered 92% (B1-like) and 96% (B3-like) of the time. The one formal candidate 
 tables in Vail's *American Electro-Magnetic Telegraph* (1845). Jittered steps reach F = 0.61 there as well, so the
 excess is only 0.09, against ≥ 0.44 for true sources, and the candidate was rejected.
 
+## 6b Key-free homophonic solving
+
+A simulated-annealing homophonic solver (letter 6-gram stupid-backoff model plus a word-initial prior on symbol letters)
+deciphers B2 without the key at 95.3% agreement with the Declaration decode. On 20 synthetic book ciphers with known
+plaintext at B1/B3 homophone density (about 2 uses per symbol versus B2's 4.2), accuracy is 6–20%. For prose, the
+objective prefers a wrong solution to the truth by 0.03–0.15 nats per letter: an information limit. Real B1 and B3 score
+within their shuffled controls. Key-free solving therefore cannot test B1/B3 at this density, and its failure on them is
+uninformative about genuineness.
+
 ## 7 Limitations
 
 - A negative result covers only what was scanned. An undigitised letter, manuscript or local printing cannot be excluded.

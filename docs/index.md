@@ -132,6 +132,19 @@ repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as 
 true sources show an excess ≥ 0.44 (Addendum C). **Conclusion: no text in these corpora was forward-scanned to
 make B1 or B3.**
 
+## Key-free homophonic solving: B2 yes, B1/B3-type ciphers no
+
+A simulated-annealing homophonic solver (`src/homsolve.c`: letter 6-gram model with stupid backoff, plus a book-cipher
+prior on symbol letters; run on Actions) **deciphers B2 without the key**: 95.3% agreement with the Declaration decode,
+reading `ihavedepositedinthecountyofbedfordaboutfourmilesfrombufordsinanexcavationorvault…` (it even corrects the
+encoder's slips: *county*, *four*, *Buford's*, *excavation*). On 20 synthetic book ciphers with known plaintext at B1/B3's
+homophone density (about 300 symbols over 520–618 numbers, about 2 uses per symbol, versus B2's 4.2), the same solver
+reaches only 6–20% accuracy. For B1-like prose, the objective scores the wrong solution higher than the true plaintext
+(by 0.03–0.15 nats per letter), so this is an information limit, not a search failure. For B3-like names lists, the
+English model also fits names poorly. Real B1 and B3 score inside their shuffled-control ranges, which is uninformative given that power.
+**Conclusion: B1 and B3 cannot be solved without a key by this class of methods; B2 can.** This quantifies the
+qualitative "too many homophones" point (Pelling 2018). Results: `results/homsolve_summary.json`, `results/homsolve_truthgap.json`.
+
 ## Acknowledgments
 
 The Declaration-coupling result for B1 and B3 was reproduced by M.-Y. Hsieh, running the project's code with a separate set of wrong keys (830,076 windows); the key-text search was not re-run.

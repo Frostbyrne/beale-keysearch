@@ -5,3 +5,4 @@ __pycache__/
 *.parquet
 results/artifacts/
 release/
+src/homsolve
