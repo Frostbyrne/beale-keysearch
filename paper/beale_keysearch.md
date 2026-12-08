@@ -149,6 +149,10 @@ release. To guard against the known failure modes of automated "solutions", the 
 public git history before results, every claim has a reproducing script, planted-key power and shuffled controls are
 reported, and all problems found during the work are logged publicly (`results/LOG.md`).
 
+## Acknowledgments
+
+The Declaration-coupling result for B1 and B3 was reproduced by M.-Y. Hsieh, running the project's code with a separate set of wrong keys (830,076 windows); the key-text search was not re-run.
+
 ## References
 
 Campanelli, A. (2022). A statistical cryptanalysis of the Beale ciphers. *Cryptologia*.

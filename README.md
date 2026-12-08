@@ -30,6 +30,10 @@ Write-up: **https://frostbyrne.github.io/beale-keysearch/**
 | Chronicling America, Virginia newspapers (pages ≤1885) | 257,973 pages (1.89 billion words) | done: no key |
 | **total** | **351,559 texts/pages, 8.8 billion words** | **no key; no forward-scan source** |
 
+## Acknowledgments
+
+The Declaration-coupling result for B1 and B3 was reproduced by M.-Y. Hsieh, running the project's code with a separate set of wrong keys (830,076 windows); the key-text search was not re-run.
+
 ## What's here
 
 * `data/ciphers.json`: B1/B2/B3 from the validated Wikisource transcription of the 1885 pamphlet, checked against

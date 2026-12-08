@@ -132,6 +132,10 @@ repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as 
 true sources show an excess ≥ 0.44 (Addendum C). **Conclusion: no text in these corpora was forward-scanned to
 make B1 or B3.**
 
+## Acknowledgments
+
+The Declaration-coupling result for B1 and B3 was reproduced by M.-Y. Hsieh, running the project's code with a separate set of wrong keys (830,076 windows); the key-text search was not re-run.
+
 ## Limitations
 
 * A negative result covers only the corpora and conventions scanned. A private letter, an unprinted
