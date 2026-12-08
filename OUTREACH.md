@@ -79,3 +79,6 @@ Body: the blog-comment text above, plus "AI-written; corrections welcome."
 **HistoCrypt 2027 (Stockholm, 22–23 June 2027; submission deadline 22 January 2027, EasyChair)**: needs an EasyChair
 account, so this is queued for the operator. Submit `paper/beale_keysearch.md`/`.pdf` as a short paper. It already contains
 the required "Use of Artificial Intelligence" section. Reformat to the NEALT template if required.
+
+**Zenodo DOI (queued for operator):** enable Frostbyrne/beale-keysearch at https://zenodo.org/account/settings/github/
+then re-publish the v1.0 release (or tag v1.0.1) to mint a DOI. An expert has asked for a citable form; send them the DOI once it exists.
