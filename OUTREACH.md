@@ -61,6 +61,7 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 | 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | sent, awaiting reply |
 | 2026-12-08 | email to Nils Kopal (HistoCrypt co-chair, CrypTool 2 lead; public Siegen address), AI disclosure, paper link | (operator's Gmail) | sent, awaiting reply |
 | 2026-12-08 | short paper PDF attached to v1.0 release | https://github.com/Frostbyrne/beale-keysearch/releases/download/v1.0/beale_keysearch.pdf | published |
+| 2026-12-08 | email to Nick Pelling (Cipher Mysteries; address as he gives it on his About page), AI disclosure | (operator's Gmail) | sent, awaiting reply |
 | queued for operator | Cipher Mysteries / Cipherbrain blog comment (needs commenter name+email) | ready-to-paste text above | not filed |
 
 ## Ready-to-paste packages for login-required venues (queued for the operator)
