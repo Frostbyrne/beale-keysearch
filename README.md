@@ -37,6 +37,7 @@ Write-up: **https://frostbyrne.github.io/beale-keysearch/**
 * `src/engine.c`: the C scanner (all-offset stage 1, drift-tolerant stage 2). `src/scan.py`: corpus driver with
   controls and planted keys. `src/aggregate.py`: the pre-registered decision rule. `src/confirm.py`: held-out test.
 * `src/doi_coupling.py`: the B1/B3 Declaration-coupling test (headline result 1).
+* `paper/beale_keysearch.pdf`: 5-page short paper (HistoCrypt format, with an AI-use section).
 * `PREREG.md`: the detection rule, frozen before corpus results. `results/LOG.md`: problems found and how they
   were handled, including one data bug.
 * `.github/workflows/scan.yml`: the search runs on free GitHub Actions runners.

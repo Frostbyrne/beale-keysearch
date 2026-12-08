@@ -4,7 +4,7 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
 
 # The Beale ciphers B1 and B3: what a rigorous search rules out
 
-*A reproducible study. Code, data and every number on this page come from
+*A reproducible study ([5-page paper, PDF](https://github.com/Frostbyrne/beale-keysearch/releases/download/v1.0/beale_keysearch.pdf)). Code, data and every number on this page come from
 [github.com/Frostbyrne/beale-keysearch](https://github.com/Frostbyrne/beale-keysearch).*
 
 ## Headline results

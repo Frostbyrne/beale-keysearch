@@ -59,6 +59,8 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 | 2026-12-08 | GitHub release v1.0 (raw results attached) | https://github.com/Frostbyrne/beale-keysearch/releases/tag/v1.0 | published |
 | 2026-12-08 | Software Heritage archival request | https://archive.softwareheritage.org/api/1/origin/save/2741180/ | accepted |
 | 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | sent, awaiting reply |
+| 2026-12-08 | email to Nils Kopal (HistoCrypt co-chair, CrypTool 2 lead; public Siegen address), AI disclosure, paper link | (operator's Gmail) | sent, awaiting reply |
+| 2026-12-08 | short paper PDF attached to v1.0 release | https://github.com/Frostbyrne/beale-keysearch/releases/download/v1.0/beale_keysearch.pdf | published |
 | queued for operator | Cipher Mysteries / Cipherbrain blog comment (needs commenter name+email) | ready-to-paste text above | not filed |
 
 ## Ready-to-paste packages for login-required venues (queued for the operator)
@@ -72,3 +74,7 @@ forward-scan fingerprint. Negative results, logged bugs, and code are all public
 
 **Reddit r/codes / r/cryptography**: title: `Beale ciphers: a calibrated negative result (351k texts searched) + proof B1 was built from the pamphlet's Declaration`
 Body: the blog-comment text above, plus "AI-written; corrections welcome."
+
+**HistoCrypt 2027 (Stockholm, 22–23 June 2027; submission deadline 22 January 2027, EasyChair)**: needs an EasyChair
+account, so this is queued for the operator. Submit `paper/beale_keysearch.md`/`.pdf` as a short paper. It already contains
+the required "Use of Artificial Intelligence" section. Reformat to the NEALT template if required.
