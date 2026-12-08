@@ -15,17 +15,20 @@ Write-up: **https://frostbyrne.github.io/beale-keysearch/**
    shows no link to the Declaration. This is the likelihood "under a genuine cipher with another key" that recent
    studies (holarchic 2026; Hsieh, *Cryptologia* 2026) explicitly left open.
 2. **B3 shows no link to the Declaration** (z = −1.4), so B3 is where a key-text search is meaningful.
-3. **No key text found** in the corpora scanned so far: every start offset, four numbering conventions (W1/W2/W3
+3. **No key text found** in 351,559 pre-1885 texts and newspaper pages (8.8 billion words): every start offset, four numbering conventions (W1/W2/W3
    word-initial and letter index), and drift-tolerant decoding that absorbs encoder miscounts and OCR word splits.
    Every flagged hit failed a blind held-out test. Power is measured by planting synthetic keys inside the real
-   corpus texts: 85–91% for B1-like prose keys and 59–74% for B3-like names keys (100% with no encoder miscounts).
+   corpus texts: 85–93% for B1-like prose keys and 58–75% for B3-like names keys per corpus (100% with no encoder miscounts).
+   A plaintext-free forward-scan fingerprint search of the same texts finds no source text that B1 or B3 was scanned
+   from (92–96% power for planted scanning encoders).
 
 | corpus | texts (≤1885) | status |
 |---|---|---|
 | Project Gutenberg (authors born ≤1860, or undated) | 25,798 distinct, 1.86 billion words | done: no key |
 | Library of Congress Selected Digitized Books | 42,396 (2.91 billion words) | done: no key |
 | British Library digitised books (English, ≤1885) | 25,392 (2.13 billion words) | done: no key |
-| Chronicling America, Virginia newspapers (pages ≤1885) | | running |
+| Chronicling America, Virginia newspapers (pages ≤1885) | 257,973 pages (1.89 billion words) | done: no key |
+| **total** | **351,559 texts/pages, 8.8 billion words** | **no key; no forward-scan source** |
 
 ## What's here
 

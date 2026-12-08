@@ -33,13 +33,18 @@ title: "The Beale ciphers: an exhaustive calibrated key-text search, and proof t
    books (46%). Against holarchic's own 1,311-word Declaration list, the list their nearest-forward encoder uses, B3 gives 35% (36% with ±1 tolerance). A forward scan would give about 95–100% (verified by simulation). B3's ascending structure came from
    something else: either a forward scan through a *different* text, or no key consultation at all.
    This test needs no plaintext model, so it can also search for that text: see the fingerprint search below.
-4. **Key-text search: no key text found** in **93,586 distinct texts and 6.9 billion words** available before 1885:
-   25,798 Project Gutenberg texts (1.86 billion words), 42,396 Library of Congress books dated ≤1885 (2.91 billion
-   words of OCR) and 25,392 British Library books dated ≤1885 (2.13 billion words of OCR). Every start offset was scored, under 4 numbering conventions, with drift-tolerant decoding. Every
-   non-degenerate hit flagged by the pre-registered rule, or by a more sensitive secondary rule, failed the blind
-   held-out test. On these same corpora the pipeline recovers **85–93%** of planted B1-like keys and **59–74%** of
-   planted B3-like keys: 100% when the encoder made no miscounts, falling as miscounts accumulate (Figure 2).
-   The Virginia newspaper scan (Chronicling America pages ≤1885) is running; this page is updated when it finishes.
+4. **Key-text search: no key text found** in **351,559 texts and newspaper pages (8.8 billion words)** available
+   before 1885:
+   - 25,798 Project Gutenberg texts (1.86 billion words);
+   - 42,396 Library of Congress books dated ≤1885 (2.91 billion words of OCR);
+   - 25,392 British Library books dated ≤1885 (2.13 billion);
+   - 257,973 Virginia newspaper pages from Chronicling America (58 titles, 1797–1885; 1.89 billion).
+
+   Every start offset was scored under 4 numbering conventions, with drift-tolerant decoding. No non-degenerate hit
+   survived the pre-registered rule, and the few non-degenerate hits flagged in the letter-index convention all failed
+   the blind held-out test. On these same texts the pipeline recovers **85–93%** of planted B1-like keys and **58–75%**
+   of planted B3-like keys under each corpus's own threshold (86% / 55% under a single corpus-wide threshold): 100%
+   with no encoder miscounts, falling as miscounts accumulate (Figure 2).
 
 ## Why another Beale study
 
@@ -91,11 +96,14 @@ the same numbers give `iaabwotltf`, `aabbceactdi` and `obfdetahtipklmmnh`; the r
 
 ![Power](fig/power.png)
 
-*Figure 2. Planted-key recovery on real corpus texts (1,161 B1-like and 1,179 B3-like plants, Gutenberg), by number
-of cumulative miscounts in the simulated encoder.*
+*Figure 2. Planted-key recovery on real corpus texts (16,624 B1-like and 17,613 B3-like plants across all four corpora;
+single corpus-wide threshold, the conservative version), by number of cumulative miscounts in the simulated encoder.*
 
-**Controls.** Shuffled B1/B3 go through the identical pipeline on 1 text in 10. In no convention do real-cipher
-stage-1 maxima differ from shuffled-cipher maxima on the same texts (Mann–Whitney p between 0.15 and 0.84). One
+**Controls.** Shuffled B1/B3 go through the identical pipeline on 1 text in 10. Real-cipher stage-1 maxima never
+exceed shuffled-cipher maxima significantly after correcting for the 32 corpus × convention × cipher tests. The smallest
+p is 0.01 (B1, letter index, newspapers), against a Bonferroni threshold of 0.0016. In the newspapers, real B3 sits
+consistently *below* its shuffled control (p = 1.00 for an excess), a structural effect of B3's ascending number
+sequence, not a key signal. One
 apparent difference turned out to be a data bug: duplicated license text in the source dataset. It was found,
 fixed, and is documented in the [lab log](https://github.com/Frostbyrne/beale-keysearch/blob/main/results/LOG.md).
 
@@ -116,6 +124,8 @@ Addendum A](https://github.com/Frostbyrne/beale-keysearch/blob/main/PREREG.md)).
 | Project Gutenberg | 25,800 | 0.697 / 0.705 | 91% / 95% (all reset rates, with miscounts) | 1, rejected (see below) |
 | Library of Congress ≤1885 | 42,396 | 0.697 / 0.682 | 92.5% / 96.4% | 0 |
 | British Library ≤1885 | 25,423 | 0.697 / 0.653 | 94.4% / 97.0% | 0 |
+| Virginia newspapers ≤1885 | 258,269 pages | 0.697 / 0.659 | 93% / 97% | 0 |
+| **all** | **351,888** | **0.697 / 0.705** | **92.2% / 96.3%** | 1, rejected |
 
 The one formal candidate, B3 against Vail's *The American Electro-Magnetic Telegraph* (1845), sits in a run of
 repeated "A B C … Z" alphabet tables. There, jittered steps reach F = 0.61 as well, so the real steps' excess is only 0.09;

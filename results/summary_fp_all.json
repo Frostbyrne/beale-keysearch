@@ -1,0 +1,1854 @@
+{
+ "n_books": {
+  "bl": 25423,
+  "loc": 42396,
+  "pg": 25800,
+  "news": 258269
+ },
+ "conventions": {
+  "W1": {
+   "threshold_z": 6.709,
+   "B1": {
+    "n_hits": 1659400,
+    "max_z": 6.7,
+    "max_F": 0.697,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.7,
+      "F": 0.6667,
+      "src": "loc",
+      "id": "34034488",
+      "title": "The poetical works of William Cowper. Complete edition, with",
+      "year": 1872,
+      "off": 173350,
+      "lev": 1
+     },
+     {
+      "z": 6.618,
+      "F": 0.6533,
+      "src": "news",
+      "id": "sn84024738/1880/12/14/ed-1/seq-3/ocr.txt",
+      "title": "sn84024738",
+      "year": 1880,
+      "off": 3251,
+      "lev": 2
+     },
+     {
+      "z": 6.511,
+      "F": 0.6494,
+      "src": "pg",
+      "id": "55899",
+      "title": "Kew Gardens\nWith 24 full-page Illustrations in Colour",
+      "year": null,
+      "off": 14356,
+      "lev": 3
+     },
+     {
+      "z": 6.405,
+      "F": 0.6494,
+      "src": "news",
+      "id": "sn84024735/1838/04/03/ed-1/seq-3/ocr.txt",
+      "title": "sn84024735",
+      "year": 1838,
+      "off": 1648,
+      "lev": 3
+     },
+     {
+      "z": 6.392,
+      "F": 0.6528,
+      "src": "loc",
+      "id": "43039494",
+      "title": "The Parisians.",
+      "year": 1874,
+      "off": 243029,
+      "lev": 1
+     },
+     {
+      "z": 6.373,
+      "F": 0.6528,
+      "src": "bl",
+      "id": "000557697",
+      "title": "The Poetical Works of Lord Byron. Collected and arranged wit",
+      "year": 1859,
+      "off": 597594,
+      "lev": 1
+     },
+     {
+      "z": 6.369,
+      "F": 0.6389,
+      "src": "loc",
+      "id": "22015351",
+      "title": "Familiar lectures on the Pentateuch;",
+      "year": 1867,
+      "off": 59789,
+      "lev": 1
+     },
+     {
+      "z": 6.367,
+      "F": 0.6364,
+      "src": "loc",
+      "id": "37016291",
+      "title": "A complete concordance to the Old and New Testament:",
+      "year": 1868,
+      "off": 826591,
+      "lev": 3
+     },
+     {
+      "z": 6.363,
+      "F": 0.6667,
+      "src": "pg",
+      "id": "28158",
+      "title": "History of the War in South Africa 1899-1902 v. 1 (of 4)\nCom",
+      "year": null,
+      "off": 146487,
+      "lev": 0
+     },
+     {
+      "z": 6.35,
+      "F": 0.6389,
+      "src": "loc",
+      "id": "03011089",
+      "title": "A complete descriptive and statistical gazetteer of the Unit",
+      "year": 1845,
+      "off": 34785,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 1755530,
+    "max_z": 7.181,
+    "max_F": 0.7045,
+    "n_F_ge_0.7": 1,
+    "n_candidates": 1,
+    "top": [
+     {
+      "z": 7.181,
+      "F": 0.7045,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9652,
+      "lev": 0
+     },
+     {
+      "z": 7.067,
+      "F": 0.6989,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9688,
+      "lev": 0
+     },
+     {
+      "z": 6.84,
+      "F": 0.6875,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9689,
+      "lev": 0
+     },
+     {
+      "z": 6.758,
+      "F": 0.6085,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9616,
+      "lev": 2
+     },
+     {
+      "z": 6.613,
+      "F": 0.6761,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9653,
+      "lev": 0
+     },
+     {
+      "z": 6.527,
+      "F": 0.6,
+      "src": "pg",
+      "id": "60687",
+      "title": "The Magician's Own Book, or, the Whole Art of Conjuring\nBein",
+      "year": null,
+      "off": 107629,
+      "lev": 2
+     },
+     {
+      "z": 6.274,
+      "F": 0.6364,
+      "src": "pg",
+      "id": "58324",
+      "title": "Chaste as Ice, Pure as Snow: A Novel",
+      "year": null,
+      "off": 33666,
+      "lev": 0
+     },
+     {
+      "z": 6.264,
+      "F": 0.5875,
+      "src": "pg",
+      "id": "60687",
+      "title": "The Magician's Own Book, or, the Whole Art of Conjuring\nBein",
+      "year": null,
+      "off": 107611,
+      "lev": 3
+     },
+     {
+      "z": 6.264,
+      "F": 0.5875,
+      "src": "pg",
+      "id": "60687",
+      "title": "The Magician's Own Book, or, the Whole Art of Conjuring\nBein",
+      "year": null,
+      "off": 107648,
+      "lev": 3
+     },
+     {
+      "z": 6.264,
+      "F": 0.5875,
+      "src": "pg",
+      "id": "60687",
+      "title": "The Magician's Own Book, or, the Whole Art of Conjuring\nBein",
+      "year": null,
+      "off": 107765,
+      "lev": 3
+     }
+    ],
+    "candidates": [
+     {
+      "z": 7.181,
+      "F": 0.7045,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9652,
+      "lev": 0
+     }
+    ]
+   },
+   "B1shuf": {
+    "n_hits": 166605,
+    "max_z": 6.709,
+    "max_F": 0.6604,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.709,
+      "F": 0.6508,
+      "src": "pg",
+      "id": "22496",
+      "title": "The Settlers in Canada",
+      "year": null,
+      "off": 69273,
+      "lev": 3
+     },
+     {
+      "z": 6.436,
+      "F": 0.6349,
+      "src": "pg",
+      "id": "13612",
+      "title": "Studies in the Psychology of Sex, Volume 3\nAnalysis of the S",
+      "year": null,
+      "off": 65229,
+      "lev": 3
+     },
+     {
+      "z": 6.273,
+      "F": 0.619,
+      "src": "bl",
+      "id": "002819863",
+      "title": "The Greece of the Greeks",
+      "year": 1845,
+      "off": 62478,
+      "lev": 3
+     },
+     {
+      "z": 6.198,
+      "F": 0.6415,
+      "src": "loc",
+      "id": "06037150",
+      "title": "A manual for trustees and teachers of common schools.",
+      "year": 1879,
+      "off": 3059,
+      "lev": 0
+     },
+     {
+      "z": 6.196,
+      "F": 0.6271,
+      "src": "loc",
+      "id": "33031953",
+      "title": "Days in the East; or, Random recollections of Greece, Palest",
+      "year": 1885,
+      "off": 28288,
+      "lev": 1
+     },
+     {
+      "z": 6.185,
+      "F": 0.6604,
+      "src": "news",
+      "id": "sn84024735/1840/09/18/ed-1/seq-2/ocr.txt",
+      "title": "sn84024735",
+      "year": 1840,
+      "off": 3495,
+      "lev": 0
+     },
+     {
+      "z": 6.144,
+      "F": 0.6226,
+      "src": "loc",
+      "id": "02003201",
+      "title": "Allgemeine geschichte der Vereinigten Staaten von Amerika vo",
+      "year": 1879,
+      "off": 115931,
+      "lev": 0
+     },
+     {
+      "z": 6.11,
+      "F": 0.6102,
+      "src": "pg",
+      "id": "29084",
+      "title": "The Cook and Housekeeper's Complete and Universal Dictionary",
+      "year": null,
+      "off": 82885,
+      "lev": 1
+     },
+     {
+      "z": 6.108,
+      "F": 0.6415,
+      "src": "pg",
+      "id": "40589",
+      "title": "A Brief History of Wood-engraving From Its Invention",
+      "year": null,
+      "off": 10080,
+      "lev": 0
+     },
+     {
+      "z": 6.107,
+      "F": 0.619,
+      "src": "bl",
+      "id": "000348774",
+      "title": "Travels in Malta and Sicily, with sketches of Gibraltar, in ",
+      "year": 1831,
+      "off": 147835,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 176095,
+    "max_z": 6.669,
+    "max_F": 0.5941,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.669,
+      "F": 0.5752,
+      "src": "news",
+      "id": "sn89053987/1874/12/30/ed-1/seq-1/ocr.txt",
+      "title": "sn89053987",
+      "year": 1874,
+      "off": 204,
+      "lev": 1
+     },
+     {
+      "z": 6.539,
+      "F": 0.5575,
+      "src": "loc",
+      "id": "44033423",
+      "title": "Canyon and crater; or, scenes in California and the Sandwich",
+      "year": 1874,
+      "off": 16642,
+      "lev": 1
+     },
+     {
+      "z": 6.515,
+      "F": 0.5941,
+      "src": "loc",
+      "id": "06017242",
+      "title": "Bourdaloue and Louis XIV. Or, The preacher and the king.",
+      "year": 1870,
+      "off": 56060,
+      "lev": 0
+     },
+     {
+      "z": 6.377,
+      "F": 0.5941,
+      "src": "news",
+      "id": "sn85025007/1841/02/03/ed-1/seq-1/ocr.txt",
+      "title": "sn85025007",
+      "year": 1841,
+      "off": 4881,
+      "lev": 0
+     },
+     {
+      "z": 6.328,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "003734248",
+      "title": "The New World in 1859. Being the United States and Canada, i",
+      "year": 1859,
+      "off": 94330,
+      "lev": 0
+     },
+     {
+      "z": 6.326,
+      "F": 0.5417,
+      "src": "pg",
+      "id": "40156",
+      "title": "Encyclopaedia Britannica, 11th Edition, \"Ichthyology\" to \"In",
+      "year": null,
+      "off": 58046,
+      "lev": 3
+     },
+     {
+      "z": 6.317,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "000487152",
+      "title": "A General Gazetteer, in miniature ... The whole revised ... ",
+      "year": 1869,
+      "off": 451370,
+      "lev": 0
+     },
+     {
+      "z": 6.289,
+      "F": 0.5487,
+      "src": "pg",
+      "id": "58104",
+      "title": "Observations on Coroners",
+      "year": null,
+      "off": 6511,
+      "lev": 1
+     },
+     {
+      "z": 6.263,
+      "F": 0.55,
+      "src": "bl",
+      "id": "003617976",
+      "title": "Historical Notes. 1509-1714",
+      "year": 1856,
+      "off": 4645,
+      "lev": 3
+     },
+     {
+      "z": 6.206,
+      "F": 0.5941,
+      "src": "news",
+      "id": "sn85025007/1873/07/15/ed-1/seq-3/ocr.txt",
+      "title": "sn85025007",
+      "year": 1873,
+      "off": 4980,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "W2": {
+   "threshold_z": 6.548,
+   "B1": {
+    "n_hits": 1666335,
+    "max_z": 6.986,
+    "max_F": 0.6818,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.986,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "000610424",
+      "title": "Syria, the Holy Land, Asia Minor, &c, illustrated. In a seri",
+      "year": 1853,
+      "off": 131336,
+      "lev": 1
+     },
+     {
+      "z": 6.869,
+      "F": 0.6667,
+      "src": "news",
+      "id": "sn84024738/1880/12/14/ed-1/seq-3/ocr.txt",
+      "title": "sn84024738",
+      "year": 1880,
+      "off": 3350,
+      "lev": 2
+     },
+     {
+      "z": 6.776,
+      "F": 0.6818,
+      "src": "bl",
+      "id": "003447835",
+      "title": "The Recent Origin of Man, as illustrated by geology and the ",
+      "year": 1875,
+      "off": 250370,
+      "lev": 0
+     },
+     {
+      "z": 6.7,
+      "F": 0.6667,
+      "src": "loc",
+      "id": "34034488",
+      "title": "The poetical works of William Cowper. Complete edition, with",
+      "year": 1872,
+      "off": 174021,
+      "lev": 1
+     },
+     {
+      "z": 6.673,
+      "F": 0.6806,
+      "src": "news",
+      "id": "sn84024656/1847/02/20/ed-1/seq-1/ocr.txt",
+      "title": "sn84024656",
+      "year": 1847,
+      "off": 9069,
+      "lev": 1
+     },
+     {
+      "z": 6.587,
+      "F": 0.6818,
+      "src": "loc",
+      "id": "03002472",
+      "title": "Elements of history, ancient and modern",
+      "year": 1866,
+      "off": 142147,
+      "lev": 0
+     },
+     {
+      "z": 6.534,
+      "F": 0.6494,
+      "src": "bl",
+      "id": "000557697",
+      "title": "The Poetical Works of Lord Byron. Collected and arranged wit",
+      "year": 1859,
+      "off": 599696,
+      "lev": 3
+     },
+     {
+      "z": 6.504,
+      "F": 0.6364,
+      "src": "news",
+      "id": "sn84024738/1868/10/29/ed-1/seq-1/ocr.txt",
+      "title": "sn84024738",
+      "year": 1868,
+      "off": 235,
+      "lev": 3
+     },
+     {
+      "z": 6.425,
+      "F": 0.6515,
+      "src": "loc",
+      "id": "04030354",
+      "title": "Elements of chemistry, including the applications of the sci",
+      "year": 1843,
+      "off": 377757,
+      "lev": 0
+     },
+     {
+      "z": 6.4,
+      "F": 0.6234,
+      "src": "loc",
+      "id": "04035168",
+      "title": "Lempriere's classical dictionary, abridged for public and pr",
+      "year": 1849,
+      "off": 189449,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 1755605,
+    "max_z": 7.195,
+    "max_F": 0.7045,
+    "n_F_ge_0.7": 1,
+    "n_candidates": 1,
+    "top": [
+     {
+      "z": 7.195,
+      "F": 0.7045,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9679,
+      "lev": 0
+     },
+     {
+      "z": 7.081,
+      "F": 0.6989,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9715,
+      "lev": 0
+     },
+     {
+      "z": 6.853,
+      "F": 0.6875,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9716,
+      "lev": 0
+     },
+     {
+      "z": 6.676,
+      "F": 0.6279,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9643,
+      "lev": 1
+     },
+     {
+      "z": 6.626,
+      "F": 0.6761,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9680,
+      "lev": 0
+     },
+     {
+      "z": 6.591,
+      "F": 0.6047,
+      "src": "pg",
+      "id": "38888",
+      "title": "Out of a Labyrinth",
+      "year": null,
+      "off": 8913,
+      "lev": 1
+     },
+     {
+      "z": 6.53,
+      "F": 0.6,
+      "src": "pg",
+      "id": "60687",
+      "title": "The Magician's Own Book, or, the Whole Art of Conjuring\nBein",
+      "year": null,
+      "off": 108232,
+      "lev": 2
+     },
+     {
+      "z": 6.416,
+      "F": 0.5953,
+      "src": "bl",
+      "id": "003512490",
+      "title": "Discoveries in Australia; with an account of the coasts and ",
+      "year": 1846,
+      "off": 40940,
+      "lev": 1
+     },
+     {
+      "z": 6.414,
+      "F": 0.614,
+      "src": "pg",
+      "id": "32520",
+      "title": "Hildegarde's Harvest",
+      "year": null,
+      "off": 28410,
+      "lev": 1
+     },
+     {
+      "z": 6.38,
+      "F": 0.5532,
+      "src": "loc",
+      "id": "ca17003119",
+      "title": "Cobb's expositor, or Sequel to the spelling book: containing",
+      "year": 1833,
+      "off": 683,
+      "lev": 2
+     }
+    ],
+    "candidates": [
+     {
+      "z": 7.195,
+      "F": 0.7045,
+      "src": "pg",
+      "id": "61533",
+      "title": "The American Electro Magnetic Telegraph\nWith the Reports of ",
+      "year": null,
+      "off": 9679,
+      "lev": 0
+     }
+    ]
+   },
+   "B1shuf": {
+    "n_hits": 167265,
+    "max_z": 6.317,
+    "max_F": 0.6604,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.317,
+      "F": 0.6604,
+      "src": "loc",
+      "id": "12004604",
+      "title": "The Lawrence speaker. A selection of literary gems in poetry",
+      "year": 1872,
+      "off": 113998,
+      "lev": 0
+     },
+     {
+      "z": 6.198,
+      "F": 0.6415,
+      "src": "loc",
+      "id": "06037150",
+      "title": "A manual for trustees and teachers of common schools.",
+      "year": 1879,
+      "off": 3069,
+      "lev": 0
+     },
+     {
+      "z": 6.183,
+      "F": 0.6271,
+      "src": "loc",
+      "id": "33031953",
+      "title": "Days in the East; or, Random recollections of Greece, Palest",
+      "year": 1885,
+      "off": 28471,
+      "lev": 1
+     },
+     {
+      "z": 6.109,
+      "F": 0.619,
+      "src": "bl",
+      "id": "003966698",
+      "title": "The Dark woman : or, The Days of the Prince Regent",
+      "year": 1862,
+      "off": 77202,
+      "lev": 3
+     },
+     {
+      "z": 6.105,
+      "F": 0.6102,
+      "src": "pg",
+      "id": "29084",
+      "title": "The Cook and Housekeeper's Complete and Universal Dictionary",
+      "year": null,
+      "off": 83435,
+      "lev": 1
+     },
+     {
+      "z": 6.052,
+      "F": 0.6604,
+      "src": "news",
+      "id": "sn84024738/1866/01/31/ed-1/seq-3/ocr.txt",
+      "title": "sn84024738",
+      "year": 1866,
+      "off": 3777,
+      "lev": 0
+     },
+     {
+      "z": 5.989,
+      "F": 0.6032,
+      "src": "pg",
+      "id": "43059",
+      "title": "Rumanian Bird and Beast Stories Rendered into English",
+      "year": null,
+      "off": 20976,
+      "lev": 3
+     },
+     {
+      "z": 5.945,
+      "F": 0.6032,
+      "src": "bl",
+      "id": "002819863",
+      "title": "The Greece of the Greeks",
+      "year": 1845,
+      "off": 62708,
+      "lev": 3
+     },
+     {
+      "z": 5.936,
+      "F": 0.6415,
+      "src": "pg",
+      "id": "21255",
+      "title": "The Eagle's Heart",
+      "year": null,
+      "off": 76274,
+      "lev": 0
+     },
+     {
+      "z": 5.922,
+      "F": 0.619,
+      "src": "news",
+      "id": "sn84024735/1833/01/08/ed-1/seq-2/ocr.txt",
+      "title": "sn84024735",
+      "year": 1833,
+      "off": 3267,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 176105,
+    "max_z": 6.548,
+    "max_F": 0.5941,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.548,
+      "F": 0.5575,
+      "src": "loc",
+      "id": "44033423",
+      "title": "Canyon and crater; or, scenes in California and the Sandwich",
+      "year": 1874,
+      "off": 16709,
+      "lev": 1
+     },
+     {
+      "z": 6.511,
+      "F": 0.5941,
+      "src": "loc",
+      "id": "06017242",
+      "title": "Bourdaloue and Louis XIV. Or, The preacher and the king.",
+      "year": 1870,
+      "off": 56184,
+      "lev": 0
+     },
+     {
+      "z": 6.385,
+      "F": 0.5941,
+      "src": "news",
+      "id": "sn85025007/1841/02/03/ed-1/seq-1/ocr.txt",
+      "title": "sn85025007",
+      "year": 1841,
+      "off": 4893,
+      "lev": 0
+     },
+     {
+      "z": 6.33,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "003734248",
+      "title": "The New World in 1859. Being the United States and Canada, i",
+      "year": 1859,
+      "off": 94919,
+      "lev": 0
+     },
+     {
+      "z": 6.308,
+      "F": 0.5644,
+      "src": "bl",
+      "id": "000487152",
+      "title": "A General Gazetteer, in miniature ... The whole revised ... ",
+      "year": 1869,
+      "off": 453243,
+      "lev": 0
+     },
+     {
+      "z": 6.262,
+      "F": 0.55,
+      "src": "bl",
+      "id": "003617976",
+      "title": "Historical Notes. 1509-1714",
+      "year": 1856,
+      "off": 4649,
+      "lev": 3
+     },
+     {
+      "z": 6.215,
+      "F": 0.5941,
+      "src": "news",
+      "id": "sn85025007/1873/07/15/ed-1/seq-3/ocr.txt",
+      "title": "sn85025007",
+      "year": 1873,
+      "off": 5010,
+      "lev": 0
+     },
+     {
+      "z": 6.133,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "000307734",
+      "title": "The Student's Manual of Modern Geography. Mathematical, phys",
+      "year": 1868,
+      "off": 56953,
+      "lev": 0
+     },
+     {
+      "z": 6.127,
+      "F": 0.5743,
+      "src": "bl",
+      "id": "001493885",
+      "title": "Mine Own People [A novel.]",
+      "year": 1884,
+      "off": 165849,
+      "lev": 0
+     },
+     {
+      "z": 6.117,
+      "F": 0.5664,
+      "src": "news",
+      "id": "sn85025007/1843/01/30/ed-1/seq-4/ocr.txt",
+      "title": "sn85025007",
+      "year": 1843,
+      "off": 856,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "W3": {
+   "threshold_z": 10.475,
+   "B1": {
+    "n_hits": 1682965,
+    "max_z": 22.39,
+    "max_F": 0.6818,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 22.39,
+      "F": 0.0909,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 206693,
+      "lev": 0
+     },
+     {
+      "z": 22.39,
+      "F": 0.0909,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 206713,
+      "lev": 0
+     },
+     {
+      "z": 20.798,
+      "F": 0.4133,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 76,
+      "lev": 2
+     },
+     {
+      "z": 20.49,
+      "F": 0.4394,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 19,
+      "lev": 0
+     },
+     {
+      "z": 20.49,
+      "F": 0.4394,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 532,
+      "lev": 0
+     },
+     {
+      "z": 20.386,
+      "F": 0.4167,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 9,
+      "lev": 1
+     },
+     {
+      "z": 20.115,
+      "F": 0.4,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 3,
+      "lev": 2
+     },
+     {
+      "z": 18.631,
+      "F": 0.0758,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 2769,
+      "lev": 0
+     },
+     {
+      "z": 18.631,
+      "F": 0.0758,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 162313,
+      "lev": 0
+     },
+     {
+      "z": 18.631,
+      "F": 0.0758,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 206670,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 1756160,
+    "max_z": 23.999,
+    "max_F": 0.6818,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 23.999,
+      "F": 0.5,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 517,
+      "lev": 0
+     },
+     {
+      "z": 22.703,
+      "F": 0.0638,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 206697,
+      "lev": 2
+     },
+     {
+      "z": 22.061,
+      "F": 0.4602,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 502,
+      "lev": 0
+     },
+     {
+      "z": 21.162,
+      "F": 0.383,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 75,
+      "lev": 2
+     },
+     {
+      "z": 20.954,
+      "F": 0.4375,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 59,
+      "lev": 0
+     },
+     {
+      "z": 20.729,
+      "F": 0.3953,
+      "src": "loc",
+      "id": "07017793",
+      "title": "Cotton buyers' and sellers' manual,",
+      "year": 1881,
+      "off": 66,
+      "lev": 1
+     },
+     {
+      "z": 18.186,
+      "F": 0.0625,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 79049,
+      "lev": 0
+     },
+     {
+      "z": 18.186,
+      "F": 0.0625,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 97038,
+      "lev": 0
+     },
+     {
+      "z": 18.186,
+      "F": 0.0625,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 159027,
+      "lev": 0
+     },
+     {
+      "z": 18.186,
+      "F": 0.0625,
+      "src": "loc",
+      "id": "10028717",
+      "title": "Lexikon angloell\u0113nikon. Syntachthen kai ekdothen pros chr\u0113si",
+      "year": 1854,
+      "off": 276831,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 168835,
+    "max_z": 10.475,
+    "max_F": 0.6604,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 10.475,
+      "F": 0.1321,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 42897,
+      "lev": 0
+     },
+     {
+      "z": 9.411,
+      "F": 0.4754,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 33,
+      "lev": 2
+     },
+     {
+      "z": 9.047,
+      "F": 0.459,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 13,
+      "lev": 2
+     },
+     {
+      "z": 9.047,
+      "F": 0.459,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 47,
+      "lev": 2
+     },
+     {
+      "z": 8.91,
+      "F": 0.1132,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 46768,
+      "lev": 0
+     },
+     {
+      "z": 8.91,
+      "F": 0.1132,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 54116,
+      "lev": 0
+     },
+     {
+      "z": 8.91,
+      "F": 0.1132,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 106174,
+      "lev": 0
+     },
+     {
+      "z": 8.682,
+      "F": 0.4426,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 511,
+      "lev": 2
+     },
+     {
+      "z": 8.576,
+      "F": 0.4286,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 64,
+      "lev": 3
+     },
+     {
+      "z": 8.465,
+      "F": 0.1017,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 45203,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 176185,
+    "max_z": 9.803,
+    "max_F": 0.6436,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 9.803,
+      "F": 0.1089,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 40492,
+      "lev": 0
+     },
+     {
+      "z": 9.131,
+      "F": 0.0924,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 40507,
+      "lev": 2
+     },
+     {
+      "z": 8.864,
+      "F": 0.099,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 46790,
+      "lev": 0
+     },
+     {
+      "z": 8.864,
+      "F": 0.099,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 54254,
+      "lev": 0
+     },
+     {
+      "z": 8.331,
+      "F": 0.4356,
+      "src": "loc",
+      "id": "06025902",
+      "title": "Julian's interest tables, containing an accurate calculation",
+      "year": 1859,
+      "off": 390,
+      "lev": 0
+     },
+     {
+      "z": 8.189,
+      "F": 0.3866,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 664,
+      "lev": 2
+     },
+     {
+      "z": 8.166,
+      "F": 0.3833,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 687,
+      "lev": 3
+     },
+     {
+      "z": 8.159,
+      "F": 0.4071,
+      "src": "loc",
+      "id": "06025902",
+      "title": "Julian's interest tables, containing an accurate calculation",
+      "year": 1859,
+      "off": 319,
+      "lev": 1
+     },
+     {
+      "z": 7.961,
+      "F": 0.375,
+      "src": "loc",
+      "id": "06029225",
+      "title": "Delisser's interest and average tables,",
+      "year": 1859,
+      "off": 58,
+      "lev": 3
+     },
+     {
+      "z": 7.924,
+      "F": 0.0891,
+      "src": "loc",
+      "id": "39024758",
+      "title": "Dissertation on the origin and connection of the Gospels:",
+      "year": 1853,
+      "off": 45207,
+      "lev": 0
+     }
+    ],
+    "candidates": []
+   }
+  },
+  "L": {
+   "threshold_z": 7.07,
+   "B1": {
+    "n_hits": 1757140,
+    "max_z": 6.785,
+    "max_F": 0.697,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.785,
+      "F": 0.697,
+      "src": "pg",
+      "id": "41253",
+      "title": "History of the Reformation of the Sixteenth Century, Volume ",
+      "year": null,
+      "off": 768941,
+      "lev": 0
+     },
+     {
+      "z": 6.768,
+      "F": 0.6806,
+      "src": "news",
+      "id": "sn84024738/1877/12/21/ed-1/seq-1/ocr.txt",
+      "title": "sn84024738",
+      "year": 1877,
+      "off": 23239,
+      "lev": 1
+     },
+     {
+      "z": 6.761,
+      "F": 0.6667,
+      "src": "pg",
+      "id": "57829",
+      "title": "\u039d\u0395\u039a\u03a1\u039f\u039a\u0397\u0394\u0395\u0399\u0391; Or, the Art of Embalming;\nWherein Is Shewn the ",
+      "year": null,
+      "off": 14253,
+      "lev": 2
+     },
+     {
+      "z": 6.75,
+      "F": 0.6667,
+      "src": "loc",
+      "id": "28017865",
+      "title": "The poetical works of Henry Wadsworth Longfellow.",
+      "year": 1884,
+      "off": 156174,
+      "lev": 1
+     },
+     {
+      "z": 6.721,
+      "F": 0.697,
+      "src": "loc",
+      "id": "01010866",
+      "title": "Jewell's Crescent city illustrated.",
+      "year": 1874,
+      "off": 461748,
+      "lev": 0
+     },
+     {
+      "z": 6.709,
+      "F": 0.697,
+      "src": "loc",
+      "id": "01010867",
+      "title": "Jewell's Crescent city, illustrated.",
+      "year": 1873,
+      "off": 469922,
+      "lev": 0
+     },
+     {
+      "z": 6.702,
+      "F": 0.697,
+      "src": "bl",
+      "id": "000714258",
+      "title": "Travels in Various Countries of Europe, Asia and Africa. (pt",
+      "year": 1810,
+      "off": 170168,
+      "lev": 0
+     },
+     {
+      "z": 6.7,
+      "F": 0.697,
+      "src": "bl",
+      "id": "000557684",
+      "title": "The Works of Lord Byron. Complete in one volume. With notes ",
+      "year": 1837,
+      "off": 2784694,
+      "lev": 0
+     },
+     {
+      "z": 6.675,
+      "F": 0.6623,
+      "src": "news",
+      "id": "sn84024738/1873/10/28/ed-1/seq-1/ocr.txt",
+      "title": "sn84024738",
+      "year": 1873,
+      "off": 17047,
+      "lev": 3
+     },
+     {
+      "z": 6.659,
+      "F": 0.6667,
+      "src": "loc",
+      "id": "02016786",
+      "title": "History of the conspiracy of Pontiac, and the war of the Nor",
+      "year": 1851,
+      "off": 328517,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3": {
+    "n_hits": 1759000,
+    "max_z": 7.636,
+    "max_F": 0.6875,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 7.636,
+      "F": 0.6605,
+      "src": "loc",
+      "id": "unk83031363",
+      "title": "The young folks' cyclop\u00e6dia of common things",
+      "year": 1879,
+      "off": 1559733,
+      "lev": 1
+     },
+     {
+      "z": 7.621,
+      "F": 0.6542,
+      "src": "loc",
+      "id": "11005879",
+      "title": "American grammar:",
+      "year": 1859,
+      "off": 233484,
+      "lev": 3
+     },
+     {
+      "z": 7.581,
+      "F": 0.6417,
+      "src": "loc",
+      "id": "06011209",
+      "title": "Gutenberg, and the art of printing",
+      "year": 1871,
+      "off": 215655,
+      "lev": 3
+     },
+     {
+      "z": 7.46,
+      "F": 0.6375,
+      "src": "pg",
+      "id": "51358",
+      "title": "Gutenberg, and the Art of Printing",
+      "year": null,
+      "off": 213401,
+      "lev": 3
+     },
+     {
+      "z": 7.455,
+      "F": 0.6383,
+      "src": "loc",
+      "id": "06011209",
+      "title": "Gutenberg, and the art of printing",
+      "year": 1871,
+      "off": 215589,
+      "lev": 2
+     },
+     {
+      "z": 7.332,
+      "F": 0.634,
+      "src": "pg",
+      "id": "51358",
+      "title": "Gutenberg, and the Art of Printing",
+      "year": null,
+      "off": 213467,
+      "lev": 2
+     },
+     {
+      "z": 7.314,
+      "F": 0.6558,
+      "src": "loc",
+      "id": "06011209",
+      "title": "Gutenberg, and the art of printing",
+      "year": 1871,
+      "off": 215677,
+      "lev": 1
+     },
+     {
+      "z": 7.311,
+      "F": 0.6558,
+      "src": "pg",
+      "id": "51358",
+      "title": "Gutenberg, and the Art of Printing",
+      "year": null,
+      "off": 213489,
+      "lev": 1
+     },
+     {
+      "z": 7.311,
+      "F": 0.6558,
+      "src": "pg",
+      "id": "51358",
+      "title": "Gutenberg, and the Art of Printing",
+      "year": null,
+      "off": 213580,
+      "lev": 1
+     },
+     {
+      "z": 7.29,
+      "F": 0.6417,
+      "src": "loc",
+      "id": "11005879",
+      "title": "American grammar:",
+      "year": 1859,
+      "off": 233306,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   },
+   "B1shuf": {
+    "n_hits": 176250,
+    "max_z": 6.827,
+    "max_F": 0.6792,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 6.827,
+      "F": 0.6667,
+      "src": "bl",
+      "id": "000553890",
+      "title": "Eug\u00e9nie. By the author of 'Miss Molly' (B. M. Butt)",
+      "year": 1877,
+      "off": 230699,
+      "lev": 3
+     },
+     {
+      "z": 6.609,
+      "F": 0.6557,
+      "src": "loc",
+      "id": "05022503",
+      "title": "Letters from Europe and the West Indies, 1843-1852.",
+      "year": 1866,
+      "off": 182380,
+      "lev": 2
+     },
+     {
+      "z": 6.546,
+      "F": 0.6441,
+      "src": "loc",
+      "id": "03020539",
+      "title": "Rudiments of astronomy.",
+      "year": 1849,
+      "off": 648,
+      "lev": 1
+     },
+     {
+      "z": 6.474,
+      "F": 0.6792,
+      "src": "bl",
+      "id": "000892116",
+      "title": "The Life and Strange Surprizing Adventures of Robinson Cruso",
+      "year": 1719,
+      "off": 219578,
+      "lev": 0
+     },
+     {
+      "z": 6.46,
+      "F": 0.661,
+      "src": "news",
+      "id": "sn84024738/1859/09/30/ed-1/seq-4/ocr.txt",
+      "title": "sn84024738",
+      "year": 1859,
+      "off": 34726,
+      "lev": 1
+     },
+     {
+      "z": 6.394,
+      "F": 0.6393,
+      "src": "loc",
+      "id": "07000892",
+      "title": "Practical surgery: including surgical dressings, bandaging, ",
+      "year": 1885,
+      "off": 875564,
+      "lev": 2
+     },
+     {
+      "z": 6.381,
+      "F": 0.6441,
+      "src": "bl",
+      "id": "000021099",
+      "title": "The Political State of the British Empire; containing a gene",
+      "year": 1818,
+      "off": 621910,
+      "lev": 1
+     },
+     {
+      "z": 6.38,
+      "F": 0.6792,
+      "src": "news",
+      "id": "sn85025007/1872/05/30/ed-1/seq-1/ocr.txt",
+      "title": "sn85025007",
+      "year": 1872,
+      "off": 6710,
+      "lev": 0
+     },
+     {
+      "z": 6.351,
+      "F": 0.6441,
+      "src": "loc",
+      "id": "09033713",
+      "title": "The character of the gentleman. An address to the students o",
+      "year": 1847,
+      "off": 43984,
+      "lev": 1
+     },
+     {
+      "z": 6.338,
+      "F": 0.6441,
+      "src": "pg",
+      "id": "44732",
+      "title": "The Library of Work and Play: Housekeeping",
+      "year": null,
+      "off": 111244,
+      "lev": 1
+     }
+    ],
+    "candidates": []
+   },
+   "B3shuf": {
+    "n_hits": 176410,
+    "max_z": 7.07,
+    "max_F": 0.6238,
+    "n_F_ge_0.7": 0,
+    "n_candidates": 0,
+    "top": [
+     {
+      "z": 7.07,
+      "F": 0.6238,
+      "src": "bl",
+      "id": "001712039",
+      "title": "My Holiday: where shall I spend it? A birds-eye view of ... ",
+      "year": 1878,
+      "off": 114,
+      "lev": 0
+     },
+     {
+      "z": 6.875,
+      "F": 0.6018,
+      "src": "news",
+      "id": "sn85025007/1860/03/24/ed-1/seq-4/ocr.txt",
+      "title": "sn85025007",
+      "year": 1860,
+      "off": 10797,
+      "lev": 1
+     },
+     {
+      "z": 6.548,
+      "F": 0.5664,
+      "src": "loc",
+      "id": "16008179",
+      "title": "The unconstitutionality of slavery.",
+      "year": 1856,
+      "off": 496806,
+      "lev": 1
+     },
+     {
+      "z": 6.545,
+      "F": 0.5664,
+      "src": "bl",
+      "id": "000858020",
+      "title": "Manual of Geology: treating of the principles of the science",
+      "year": 1864,
+      "off": 1117003,
+      "lev": 1
+     },
+     {
+      "z": 6.516,
+      "F": 0.5667,
+      "src": "loc",
+      "id": "12036036",
+      "title": "The complete works of Charles Lamb.",
+      "year": 1879,
+      "off": 199493,
+      "lev": 3
+     },
+     {
+      "z": 6.426,
+      "F": 0.5941,
+      "src": "pg",
+      "id": "34214",
+      "title": "Francis Beaumont: Dramatist\nA Portrait, with Some Account of",
+      "year": null,
+      "off": 407797,
+      "lev": 0
+     },
+     {
+      "z": 6.411,
+      "F": 0.5752,
+      "src": "news",
+      "id": "sn84024653/1876/12/15/ed-1/seq-3/ocr.txt",
+      "title": "sn84024653",
+      "year": 1876,
+      "off": 2741,
+      "lev": 1
+     },
+     {
+      "z": 6.389,
+      "F": 0.604,
+      "src": "news",
+      "id": "sn84024656/1856/06/09/ed-1/seq-3/ocr.txt",
+      "title": "sn84024656",
+      "year": 1856,
+      "off": 42000,
+      "lev": 0
+     },
+     {
+      "z": 6.382,
+      "F": 0.5664,
+      "src": "pg",
+      "id": "39846",
+      "title": "St. Nicholas Vol XIII. No. 8 June 1886\nAn Illustrated Magazi",
+      "year": null,
+      "off": 52231,
+      "lev": 1
+     },
+     {
+      "z": 6.381,
+      "F": 0.5583,
+      "src": "loc",
+      "id": "16025715",
+      "title": "Mind-cure on a material basis,",
+      "year": 1885,
+      "off": 221694,
+      "lev": 3
+     }
+    ],
+    "candidates": []
+   }
+  }
+ },
+ "power": {
+  "B1scan": {
+   "n": 16639,
+   "located": 0.9959733157040688,
+   "power": 0.921629905643368,
+   "by_reset": {
+    "0.01": [
+     4134,
+     0.9661344944363812
+    ],
+    "0.1": [
+     4155,
+     0.9622141997593261
+    ],
+    "0.3": [
+     4107,
+     0.949354760165571
+    ],
+    "0.65": [
+     4243,
+     0.8116898420928588
+    ]
+   },
+   "median_F": 0.8645
+  },
+  "B3scan": {
+   "n": 17629,
+   "located": 0.9975608372567928,
+   "power": 0.9626184128424755,
+   "by_reset": {
+    "0.01": [
+     4370,
+     0.9869565217391304
+    ],
+    "0.1": [
+     4371,
+     0.9869595058339052
+    ],
+    "0.3": [
+     4428,
+     0.9735772357723578
+    ],
+    "0.65": [
+     4460,
+     0.9040358744394619
+    ]
+   },
+   "median_F": 0.921
+  }
+ }
+}

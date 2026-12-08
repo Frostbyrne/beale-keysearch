@@ -27,3 +27,8 @@
   F = 0.70, z = 7.2. The window is a run of repeated "A B C … Z" alphabet tables (the printing-telegraph section). Jittered
   steps reach F = 0.61, an excess of only 0.09 (z = 3.4), versus an excess ≥ 0.44 for planted true sources. Rejected as a
   degenerate region (PREREG Addendum C).
+* **Final (2026-12-08).** All four corpora are complete: 351,559 distinct texts/pages, 8.8 billion words. There are no
+  non-degenerate candidates in the main search beyond the Gutenberg letter-index hits that failed the held-out test,
+  and the fingerprint search has no candidate beyond the rejected Vail alphabet table. Combined summaries:
+  `results/summary_all.json`, `results/summary_fp_all.json`; per-corpus summaries in `results/summary_*.json`. Raw
+  per-text records (jsonl.gz) are attached to the v1.0 GitHub release.
