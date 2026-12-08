@@ -55,7 +55,7 @@ Code/data: https://github.com/Frostbyrne/beale-keysearch · write-up: https://fr
 | 2026-12-07 | holarchic/beale-ciphers issue | https://github.com/holarchic/beale-ciphers/issues/1 | open |
 | 2026-12-07 | myhsieh1002/beale-cipher-analysis issue | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1 | open |
 | 2026-12-08 | holarchic/beale-ciphers#1 follow-up (final numbers) | https://github.com/holarchic/beale-ciphers/issues/1#issuecomment-7509648628 | open, no replies yet |
-| 2026-12-08 | myhsieh1002/beale-cipher-analysis#1 follow-up (final numbers) | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1#issuecomment-7509649015 | open, no replies yet |
+| 2026-12-08 | myhsieh1002/beale-cipher-analysis#1 follow-up (final numbers) | https://github.com/myhsieh1002/beale-cipher-analysis/issues/1#issuecomment-7509649015 | maintainer replied publicly: reproduced the coupling results; fixed 4 transcription differences in his repo using our data (his commit 1de6324). Thanked once: https://github.com/myhsieh1002/beale-cipher-analysis/issues/1#issuecomment-7528270116 |
 | 2026-12-08 | GitHub release v1.0 (raw results attached) | https://github.com/Frostbyrne/beale-keysearch/releases/tag/v1.0 | published |
 | 2026-12-08 | Software Heritage archival request | https://archive.softwareheritage.org/api/1/origin/save/2741180/ | accepted |
 | 2026-12-08 | email to Ming-Yu Hsieh (Cryptologia 2026 author; public GitHub email), AI disclosure | (sent from operator's Gmail) | positive expert reply received 2026-12-08; answered (citable form given). Acknowledgment sentence approved by him and added verbatim (commit a491382); thanked once. Do not quote the email (confidentiality notice). |
