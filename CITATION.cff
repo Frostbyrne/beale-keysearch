@@ -9,3 +9,4 @@ version: "1.0.1"
 date-released: "2026-12-09"
 license: MIT
 keywords: [Beale ciphers, book cipher, cryptanalysis, historical cryptography, hoax, Declaration of Independence]
+doi: "10.5281/zenodo.25011663"
