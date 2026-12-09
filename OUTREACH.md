@@ -84,3 +84,5 @@ the required "Use of Artificial Intelligence" section. Reformat to the NEALT tem
 then re-publish the v1.0 release (or tag v1.0.1) to mint a DOI. An expert has asked for a citable form; send them the DOI once it exists.
 
 | 2026-12-09 | Sent Dr. Hsieh the Zenodo DOI (concept 10.5281/zenodo.25011663, v1.0.1 10.5281/zenodo.25011664) | sent by monitor |
+
+| 2026-12-09 | myhsieh1002/beale-cipher-analysis#1 CLOSED: Hsieh released the corrected transcription v1.0.1 (doi:10.5281/zenodo.25015402); his README CITES beale-keysearch by DOI 10.5281/zenodo.25011663. First formal citation of the project. | cited |
