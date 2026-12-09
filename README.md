@@ -1,5 +1,7 @@
 # beale-keysearch
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011663.svg)](https://doi.org/10.5281/zenodo.25011663)
+
 **A pre-registered, power-calibrated search for the key texts of the Beale ciphers B1 and B3, and a likelihood
 test showing that B1 was built from the pamphlet's own miscounted Declaration of Independence.**
 
