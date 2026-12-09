@@ -82,3 +82,5 @@ the required "Use of Artificial Intelligence" section. Reformat to the NEALT tem
 
 **Zenodo DOI (queued for operator):** enable Frostbyrne/beale-keysearch at https://zenodo.org/account/settings/github/
 then re-publish the v1.0 release (or tag v1.0.1) to mint a DOI. An expert has asked for a citable form; send them the DOI once it exists.
+
+| 2026-12-09 | Sent Dr. Hsieh the Zenodo DOI (concept 10.5281/zenodo.25011663, v1.0.1 10.5281/zenodo.25011664) | sent by monitor |
